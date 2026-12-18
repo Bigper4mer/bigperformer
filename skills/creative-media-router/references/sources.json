@@ -1,0 +1,113 @@
+{
+  "scope": "Optional upstream repositories. Check local availability before use.",
+  "sources": [
+    {
+      "repo": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "kind": "skill",
+      "name": "lemo-opuscar",
+      "use": "stylized code-rendered films",
+      "reviewed_commit": "f9e204293930952b61ba921cd8944d05f121beee",
+      "upstream_license": "mixed; see local LICENSE snapshot and additional client-film permission"
+    },
+    {
+      "repo": "mrdoob/three.js",
+      "url": "https://github.com/mrdoob/three.js",
+      "kind": "javascript-library",
+      "name": "three",
+      "use": "browser 3D, cameras, materials, geometry",
+      "reviewed_commit": "0245b6dad700ecc32f145dfa495c55e41fc75db7",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "patch-gg/pixelfx",
+      "url": "https://github.com/patch-gg/pixelfx",
+      "kind": "skill-and-effects-library",
+      "name": "pixelfx",
+      "use": "pixel VFX and sprite sheets",
+      "reviewed_commit": "5294518ce7c72e48b6100a744596e0acf57f2826",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "ahujasid/mcp-for-blender",
+      "url": "https://github.com/ahujasid/mcp-for-blender",
+      "kind": "mcp-server-and-blender-addon",
+      "name": "mcp-for-blender",
+      "use": "Blender scene creation, modeling, lighting, rendering",
+      "reviewed_commit": "a5a8acf2c6ae44a73670e0caf34663f16456d645",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "yihui-dev/awesome-opus5-5-videos",
+      "url": "https://github.com/yihui-dev/awesome-opus5-5-videos",
+      "kind": "reference-collection",
+      "name": null,
+      "use": "visual examples and prompt inspiration",
+      "reviewed_commit": "92aee2f586ac0715cb3cbcb6384834f98a33383d",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "joeseesun/opus-video-prompts",
+      "url": "https://github.com/joeseesun/opus-video-prompts",
+      "kind": "reference-collection",
+      "name": null,
+      "use": "prompt examples and creative structures",
+      "reviewed_commit": "7977c807781d4ba7c235247b8899a72575a30d00",
+      "upstream_license": "no license file found; use as local reference"
+    },
+    {
+      "repo": "JohnHeibel/ClaudeAnimationBase",
+      "url": "https://github.com/JohnHeibel/ClaudeAnimationBase",
+      "kind": "animation-starter",
+      "name": "claude-animation-base",
+      "use": "hand-painted p5.js character acting",
+      "reviewed_commit": "0ac8bf2b31942376cb6b8c4074715595d512acd2",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "librosa/librosa",
+      "url": "https://github.com/librosa/librosa",
+      "kind": "python-library",
+      "name": "librosa",
+      "use": "audio analysis, onset detection and beat timing",
+      "reviewed_commit": "087a8607dd86e98a9032a62b357eb9afd23a14c5",
+      "upstream_license": "ISC"
+    },
+    {
+      "repo": "pmndrs/react-three-rapier",
+      "url": "https://github.com/pmndrs/react-three-rapier",
+      "kind": "javascript-library",
+      "name": "@react-three/rapier",
+      "use": "rigid-body physics in React Three Fiber",
+      "reviewed_commit": "ae5c3fede5ca489fd7eaa8271e9d9c5eabc88e98",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "pmndrs/react-postprocessing",
+      "url": "https://github.com/pmndrs/react-postprocessing",
+      "kind": "javascript-library",
+      "name": "@react-three/postprocessing",
+      "use": "React Three Fiber bloom, depth of field and other effects",
+      "reviewed_commit": "e07ef9a890c8a202a3b20eac0249032cff4e7805",
+      "upstream_license": "MIT"
+    },
+    {
+      "repo": "Vincentwei1021/video-shotcraft",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "kind": "skill-and-remotion-toolkit",
+      "name": "video-shotcraft",
+      "use": "editable product promos, shot recipes and SFX",
+      "reviewed_commit": "075b548c2405a07b77129eb448b0b504fc60dea3",
+      "upstream_license": "Apache-2.0"
+    },
+    {
+      "repo": "ManimCommunity/manim",
+      "url": "https://github.com/ManimCommunity/manim",
+      "kind": "python-library-and-cli",
+      "name": "manim",
+      "use": "animated charts, diagrams and quantitative explainers",
+      "reviewed_commit": "16ea443e2a5f1d79db0a721161411ce916d6e733",
+      "upstream_license": "MIT"
+    }
+  ]
+}

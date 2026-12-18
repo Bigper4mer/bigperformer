@@ -1,12 +1,12 @@
 ---
 name: image
+description: Develop model-specific image prompts or repair complex prompting problems. Routine Studio thumbnails use thumbnail-design and the selected generation tool directly.
 license: CC-BY-4.0 (attribution required — Serge Shima, github.com/smixs/visual-skills)
-description: Develop model-specific image prompts or repair complex prompting problems.
 ---
 
 # Image Prompting
 
-Use for image-prompt development, not as an extra generation layer.
+Use for image-prompt development, not as an extra generation layer. For Studio thumbnails use `$thumbnail-design` and the selected image tool directly unless model-specific prompt help is needed.
 
 For a routine edit, state the concrete change, preserve-list, reference roles and output geometry. Reuse the existing model and approved reference selection. Return one usable prompt; no automatic variants or new concept exercise.
 

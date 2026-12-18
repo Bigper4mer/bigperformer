@@ -1,69 +1,46 @@
 ---
 name: video-captions
-description: "Use this skill to create and check captions."
+description: Use when applies to all `video` elements and third-party video embeds (YouTube, Vimeo) where the page owner controls the content. Prerecorded videos require `.vtt` caption files via `track`. For videos embedded via `iframe`, check that the video platform captions are enabled. Audio-only content requires transcripts instead (SC 1.2.1). Video-only content (no audio) requires a text alternative or audio description instead (SC 1.2.3).
+metadata:
+  category: accessibility
+  priority: high
+  difficulty: intermediate
+  estimatedTime: '30'
+  source: frontendchecklist.io
+  url: https://frontendchecklist.io/rules/accessibility/video-captions
 ---
 
-# Create and check captions
+# Provide captions for video content
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+Approximately 15% of adults have some degree of hearing loss. Captions are essential for deaf and hard-of-hearing users who cannot access audio content. They also benefit users in sound-sensitive environments (libraries, open offices), users watching without headphones in public, non-native speakers, and users with auditory processing disorders. WCAG SC 1.2.2 is a Level AA requirement — its absence is a legal compliance failure under the ADA, EN 301 549, and similar regulations worldwide.
 
-## Method
+## Quick Reference
 
-1. Use dialogue timecodes and meaningful sounds.
-2. Break at natural phrases and keep captions off faces and interface controls.
-3. Verify start and end synchronization after encoding and in the destination player.
+- Prerecorded video with audio: synchronized captions required — WCAG 2.1 SC 1.2.2 (Level AA)
+- Live video with audio: real-time captions required — WCAG 2.1 SC 1.2.4 (Level AA)
+- Use `<track kind='captions'>` with a `.vtt` (WebVTT) file for HTML5 `<video>` elements
+- Captions must include all spoken dialogue, speaker identification, and relevant non-speech audio (music, sound effects)
+- Subtitles and captions are different: captions include non-speech audio; subtitles translate dialogue only
 
-## Deliverable
+## Check
 
-Identify the exact version and placement. Give the observed result, affected timestamp, smallest correction and a repeatable check on the delivery surface.
+Find all `<video>` elements and video embeds (`<iframe>` from YouTube, Vimeo, etc.). For each `<video>` with audio: check for a `<track>` child element with `kind='captions'` and a valid `src` pointing to a `.vtt` file. Verify the `default` attribute is present on at least one track so captions are on by default (or document the UX reason they are off by default). For YouTube/Vimeo embeds: check that the platform's caption toggle is accessible. Also check that the `.vtt` file exists and is valid (not empty, not just music notes).
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## Fix
 
+For `<video>` elements without captions: (1) Create a WebVTT (`.vtt`) file containing synchronized caption text — include all spoken words, speaker IDs for multi-speaker content, and descriptions of relevant sounds (e.g., '[applause]', '[upbeat music]'). (2) Add `<track kind='captions' srclang='en' label='English' src='captions-en.vtt' default>` inside the `<video>` element. (3) For auto-generated captions (YouTube, AI tools): review and correct errors — auto-captions average 80% accuracy and often fail on proper nouns, technical terms, and accented speech. (4) For live streams: implement real-time captioning via a third-party captioning service or CART (Communication Access Realtime Translation).
 
-Generate caption wording from selected takes, not the original draft. Derive word timing from the selected alignment and clamp it to the cue's picture range.
+## Explain
 
-For the approved 1970s kinetic treatment:
+WCAG 2.1 SC 1.2.2 (Captions — Prerecorded, Level AA) requires synchronized text alternatives for all audio in prerecorded video content. Captions differ from subtitles: captions are intended for deaf/hard-of-hearing viewers and must include non-speech information (sound effects, music), while subtitles translate dialogue for viewers who can hear but do not understand the language. The HTML `<track>` element with `kind='captions'` delivers WebVTT files that browsers render as synchronized on-screen text. The `kind='subtitles'` value is for translation only and does not satisfy SC 1.2.2 because browsers may omit non-speech annotations.
 
-- show two to four words per phrase, stacking long phrases when needed
-- animate each word with a quick pop, modest overshoot, squash, settle, and restrained rebound
-- keep motion rhythmic rather than frantic
-- never use subtitle pills, generic dark boxes, karaoke bars, underlines, glow, or production labels
+## Code Review
 
+Review the rendered markup and interactive states that affect Provide captions for video content. Flag exact elements, roles, labels, focus behavior, or keyboard interactions that violate the rule, and note how to verify the fix with browser accessibility tooling or assistive tech.
 
-Check every caption in every shot layout it spans. A cue crossing a cut may require two placements even when its wording and timing remain unchanged. Include hook text, logo, website and closing-card copy in the same critical-content check. Save the region and measured bounds in QA, plus a representative review overlay that is not burned into the deliverable.
+---
 
-Inspect start, peak, and end frames for every diegetic cue and representative frames for voice-over. A geometric safe-zone pass does not prove character clearance; visually check each cue against faces, bodies, props, bag marks, and CTA elements. Use shot-specific placement and suitable blank prop surfaces where negative space is limited. In stacked portrait panels, a position between panels may clear both faces better than raising a lower caption into the lower speaker’s mouth; verify against the actual frames rather than applying one vertical position to every shot.
+For full implementation details, code examples, and framework-specific guidance,
+see `references/rule.md`.
 
-Also validate white-space use and readability at phone scale. Safe but tiny text fails. Text that technically fits yet competes with the action fails. Reserve protected no-caption frames when the approved ending calls for them; otherwise preserve required dialogue captions and place them clear of the logo, CTA and website.
-
-When spoken words belong on tracked cards, folders, screens, or a closing placard, render them on those physical surfaces and omit the duplicate floating caption. The tracked surface must preserve perspective, occlusion, motion blur, and its real border.
-
-
-
-Record the platform, exact placement, aspect ratio, and framing in the delivery spec. A centered composition can also be full bleed. Reflow it for the selected placement and verify overlay clearance in that version.
-
-When two versions share dimensions, name one framing cue that distinguishes them before review. Decode that frame from the exact export selected for delivery and record the frame or timestamp and file SHA-256. For a rebuilt opener, confirm the portrait headline appears once and no part of the wide title survives the crop.
-
-When the brief calls for full frame, fill the portrait raster with footage, animation, or intentional brand artwork. Set a crop or layout per shot, preserve the subject and eye-line, and rebuild affected titles from their editable layers. Check both sides of local re-renders for jumps and look for clipped or duplicated wide-screen copy. Use the target player's actual overlays where available, and verify the final in a phone-sized view. Preserve the approved soundtrack and timed captions when the picture cut keeps the same clock.
-
-
-- When a video references current news, lead with the verified agency/source, date, and precisely qualified figure. Link the primary source near the claim.
-- Preserve legal qualifiers such as `suspected`; never let the title or thumbnail imply adjudication, conviction, recovery, or proof when the source does not.
-- Generate thumbnail scene art from approved character references. Prefer deterministic exact headline copy when the selected tool route permits it; otherwise inspect generated typography word-for-word. Official logo artwork remains an original asset, never a model redraw.
-- Inspect the reference board for registration marks and unrelated icons before generation, then inspect the generated base again for copied marks before branding.
-- Validate the final thumbnail at full resolution and at approximately 360x640. Reject pale text, crowded faces, cropped anatomy, malformed props, unreadable logos, or a patch that visibly breaks the paper texture.
-
-
-
-- Use a conversational story-to-service hook.
-- Connect the video's sourcing lesson to a real buyer decision.
-- Use one direct website CTA and three to five relevant hashtags.
-- Keep paragraphs short and platform-native.
-
-
-- Use a searchable title under 60 characters without clickbait.
-- Put the hook and website CTA in the first two description lines.
-- Add a concise description, three primary hashtags, upload tags, a pinned-comment option, and simple thumbnail direction.
-- Keep title, description, and thumbnail focused on the same message.
-
-Do not claim certifications, customer outcomes, supplier counts, government eligibility, guarantees, or past performance without approved evidence. Use `AUDIT REQUIRED` for unsupported consequential claims during drafting; remove or resolve those labels before public copy is approved.
+Rule page: https://frontendchecklist.io/rules/accessibility/video-captions

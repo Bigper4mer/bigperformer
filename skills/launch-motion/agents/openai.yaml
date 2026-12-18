@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Launch Motion"
+  short_description: "Motion-led Studio launch films"
+  default_prompt: "Use $launch-motion to plan an original Studio launch film in the three-beat launch style."

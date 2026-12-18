@@ -18,7 +18,7 @@ To provide immediate, expert-level technical assistance to the editor during cre
 ## 2. Adobe Premiere Pro
 
 - **Workflow:** Utilize proxy workflows (ProRes Proxy) for heavy 4K/8K AI-generated footage.
-- **Essential Graphics:** Standardize motion templates (.mogrt) for the project branding across all videos.
+- **Essential Graphics:** Standardize motion templates (.mogrt) for Studio branding across all videos.
 - **Audio Routing:** Ensure speech enhancement tools (Essential Sound panel) are applied to vocal tracks before final mixdown.
 
 ## 3. Mobile Workflows (CapCut / LumaFusion)

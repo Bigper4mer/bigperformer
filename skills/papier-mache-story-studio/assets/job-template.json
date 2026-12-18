@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "stage": "brief",
+  "brief": {
+    "source": null,
+    "sha256": null,
+    "idea": "",
+    "niche": "",
+    "audience": "",
+    "message": "",
+    "cta": null
+  },
+  "spec": {
+    "width": 1080,
+    "height": 1920,
+    "fps_num": 30,
+    "fps_den": 1,
+    "sample_rate": 48000,
+    "pacing_versions": [
+      "regular"
+    ]
+  },
+  "creative": {
+    "style": "tactile photographic papier-mache",
+    "cast": [],
+    "scenery": "",
+    "asset_method": "auto",
+    "manual_fitting": false,
+    "manual_fitting_note": "Optional; choose when useful. Full-body cutting is also optional.",
+    "identity_sources": []
+  },
+  "authorization": {
+    "generation": {
+      "status": "not_recorded",
+      "scope": null,
+      "budget": null
+    },
+    "upload": {
+      "status": "not_recorded",
+      "scope": null
+    },
+    "public_release": {
+      "status": "not_recorded",
+      "scope": null
+    }
+  },
+  "timeline": {
+    "source_frames": null,
+    "dialogue_source": null,
+    "words": [],
+    "protected_action_ranges": [],
+    "cues": [],
+    "edits": {}
+  },
+  "assets": [],
+  "exports": [],
+  "qa": {
+    "browser": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "visual_self_review": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "decode_and_format": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "captions": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "audio_measurement": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "human_playback": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "human_listening": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    },
+    "rights": {
+      "status": "pending",
+      "evidence": [],
+      "applies_to": {}
+    }
+  },
+  "delivery": {
+    "uploads": [],
+    "public_release": false
+  },
+  "next_action": "Read the brief; inspect references; fill creative/spec and approval scope before production."
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cinematic Commercial Workflow"
+  short_description: "Create cinematic ads with Lovart and Blender"
+  default_prompt: "Use $cinematic-commercial-workflow to plan and produce a cinematic commercial with my approved tools."

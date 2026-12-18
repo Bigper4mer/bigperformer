@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "id": "anchorId",
+      "label": "Anchor asset ID",
+      "kind": "text",
+      "value": "main_character",
+      "hint": "The first image of a project. Every style reference traces back to it.",
+      "group": "References"
+    },
+    {
+      "id": "styleDescription",
+      "label": "Style description",
+      "kind": "text",
+      "value": "Premium corporate editorial illustration. Clean geometric vector shapes, flat colors with soft controlled shading, simplified anatomy, minimal facial features, subtle paper grain. Restrained palette of deep navy, burgundy, cream, warm orange and muted gold.",
+      "hint": "Written in words only in the anchor prompt. Everything else inherits the look through @references.",
+      "group": "References"
+    },
+    {
+      "id": "blankLineBetween",
+      "label": "Blank line between prompts",
+      "kind": "toggle",
+      "value": true,
+      "hint": "On: one empty line between prompts. Off: one prompt per line.",
+      "group": "Output"
+    }
+  ]
+}

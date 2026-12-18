@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Documentary"
+  short_description: "Research-led Studio documentaries and production"
+  default_prompt: "Use $documentary-research to develop a sourced Studio documentary with our approved tools and assets."

@@ -1,0 +1,15 @@
+2 · CHARACTER BOARD
+GPT Image 2 — a person, held consistent · attach a photo
+CHARACTER BOARD — PROMPT
+Create a single high-resolution, densely packed character reference sheet titled “CHARACTER BOARD” using the attached photo of the person as the single source of truth for face, hair, beard, eyes, skin tone and body proportions. The same person must appear in every panel — same age, same features. Outfit identical to the attached photo across all panels. All on-image labels in ENGLISH. Editorial reference-board layout with a dark near-black background, thin yellow neon accent light, faint film-grain overlay, and production-grade character-design UI. The composition should feel organized but not rigidly locked: allow the main portrait, metadata, and supporting panels to shift position naturally within the board. The panel arrangement can vary from generation to generation while remaining readable, balanced, and premium. Design the board so it works cleanly in different aspect ratios without depending on a fixed left-column structure.
+Include: A large hero portrait or 3/4-length character image, accompanied by a detailed metadata block: NAME · AGE · HEIGHT · BUILD · HAIR · EYES · FEATURES · OUTFIT (describe the exact clothing from the attached photo) · CHARACTER · MOOD.
+Also include six content groupings:
+PANEL 01 — VIEWS (4 full-body shots, identical outfit and lighting, neutral tan backdrop): FRONT · 3/4 LEFT · SIDE LEFT · BACK.
+PANEL 02 — EXPRESSIONS (5 tight headshots, same lighting): NEUTRAL · SMILE · THOUGHTFUL · FOCUSED · SERIOUS.
+PANEL 03 — DETAILS (2 macros): face/eyes close-up · distinctive outfit detail (jacket lapel, watch, or shoe).
+PANEL 04 — OUTFIT FLAT-LAYS (5 isolated product shots on dark background): jacket · shirt/knit · trousers · watch · shoes.
+PANEL 05 — LIGHTING / MOOD (4 same-pose portraits under different lighting): SOFT DAYLIGHT · WARM TUNGSTEN INTERIOR · COOL BLUE NIGHT · HARD CINEMATIC SIDE-LIGHT.
+PANEL 06 — COLOR PALETTE: 6 swatches with HEX codes derived from the outfit and skin tones.
+Bottom caption: “Use this character board as a visual reference for consistent depiction of the character across all generations.”
+Bottom-right tags: STYLE · Modern · Realistic · Cinematic.
+Style: photorealistic, no illustration. Consistent face across every single panel. 8K, fine grain, cinematic color grading.

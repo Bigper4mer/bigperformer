@@ -1,21 +1,43 @@
 ---
 name: imagegen
-description: "Use this skill to generate or edit a production still."
+description: 'Use when the user asks to generate or edit images via the OpenAI Image API (for example: generate image, edit/inpaint/mask, background removal or replacement, transparent background, product shots, concept art, covers, or batch variants); run the bundled CLI (`scripts/image_gen.py`) and require `OPENAI_API_KEY` for live calls.'
 ---
 
-# Generate or edit a production still
+# Image Generation Skill
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+Use `scripts/image_gen.py` for deterministic image generation/editing with credit-efficient defaults.
 
-## Method
+## Decision gate
 
-1. Describe the subject, crop and lighting.
-2. Assign one role to each source image.
-3. For edits define protected regions and the precise change.
-4. Inspect text, geometry, edges and alpha before handoff.
+- Input image present or edit/inpaint request -> edit path
+- Many prompts/variants -> batch path
+- Otherwise -> single generate path
 
-## Deliverable
+## Credit-first defaults
 
-Return one production-ready brief with source roles, protected features, change request and rejection criteria. Separate planned generation from completed output.
+- Model: `gpt-image-1.5` unless user requests otherwise
+- Start with `quality=low` for exploration
+- Increase quality only for final render or text-critical outputs
+- Keep iterations single-change only
+- Use batch only when necessary and cap concurrency
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## Workflow
+
+1. Collect prompt, constraints, avoid list, and input images/masks.
+2. Run dry-run payload check first when parameters are complex.
+3. Execute CLI with controlled output path.
+4. Validate output against constraints.
+5. Iterate with one targeted change.
+
+## Guardrails
+
+- Require `OPENAI_API_KEY` for live calls.
+- Never modify `scripts/image_gen.py` unless user asks.
+- Keep temp files under `tmp/imagegen/`; final files under `output/imagegen/`.
+
+## References
+
+- `references/cli.md`
+- `references/image-api.md`
+- `references/prompting.md`
+- `references/sample-prompts.md`

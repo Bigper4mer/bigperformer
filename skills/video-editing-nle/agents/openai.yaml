@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "Video Editing Nle"
+  short_description: "NLE editing workflows and troubleshooting guidance for DaVinci Resolve, Premiere Pro, and mobile editors. Use when handling timeline issu..."
+  default_prompt: "Use the video-editing-nle skill for this request and follow its SKILL.md workflow."

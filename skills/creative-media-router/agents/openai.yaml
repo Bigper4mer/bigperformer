@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Media Router"
+  short_description: "Choose the right local animation and video tools"
+  default_prompt: "Use $creative-media-router to select the smallest suitable creative stack for my request."

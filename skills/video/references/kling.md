@@ -341,10 +341,10 @@ Negative field. blurry, distorted hands, extra fingers, melted face, watermark, 
 ### Multi-shot with dialogue (Kling 3.0)
 
 ```text
-[Character A: Detective — late 30s, navy raincoat, tired blue eyes, three-day stubble]
+[Character A: presenter — late 30s, navy raincoat, tired blue eyes, three-day stubble]
 [Character B: Witness — early 20s, oversized hoodie, hands wrapped around a paper cup, eyes red from crying]
 
-Master intent: a 12-second interrogation in a fluorescent-lit precinct break room at 2am. The detective holds back, the witness breaks.
+Master intent: a 12-second interrogation in a fluorescent-lit precinct break room at 2am. the presenter holds back, the witness breaks.
 
 Shot 1 (0-3s). Two-shot, eye level, 35mm. Character A sits across from Character B. Static frame.
 Shot 2 (3-6s). OTS over Character A's shoulder. Character B's hands tighten on the paper cup.

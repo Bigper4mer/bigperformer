@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reference Board Recreator"
+  short_description: "Recreate cinematic character and asset boards"
+  default_prompt: "Use $reference-board-recreator to turn my attached source image into the matching cinematic reference board."

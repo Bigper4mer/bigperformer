@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "Audio Engineering"
+  short_description: "Audio engineering playbook for dialogue cleanup, EQ, compression, mastering targets, and ad/podcast-ready delivery. Use when mixing, mast..."
+  default_prompt: "Use the audio-engineering skill for this request and follow its SKILL.md workflow."

@@ -1,0 +1,330 @@
+[
+  {
+    "name": "brainstorming",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/brainstorming/GUIDE.md"
+  },
+  {
+    "name": "writing-plans",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/writing-plans/GUIDE.md"
+  },
+  {
+    "name": "executing-plans",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Superpowers 7.0.1",
+    "delivery": "bundled",
+    "resource": "skills/executing-plans/GUIDE.md"
+  },
+  {
+    "name": "sales-field-guide",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md"
+  },
+  {
+    "name": "marketing-demand-system",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md"
+  },
+  {
+    "name": "creative-media-router",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md"
+  },
+  {
+    "name": "hook-builder",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "prompts/refinements.md"
+  },
+  {
+    "name": "strict-human-output",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "No AI Slop 1.0.1",
+    "delivery": "bundled",
+    "resource": "skills/strict-human-output/GUIDE.md"
+  },
+  {
+    "name": "slop-quality-gate",
+    "phase": "brief and script",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "No AI Slop 1.0.1",
+    "delivery": "bundled",
+    "resource": "skills/slop-quality-gate/GUIDE.md"
+  },
+  {
+    "name": "ai-storyboard-director",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "motion-director",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "design-taste-frontend",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "advanced-web-design",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "epic-design",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "vox-documentaries",
+    "phase": "board and design",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "vox-style-editing",
+    "phase": "board and design",
+    "evidence": "Referenced during production skill discovery.",
+    "source": "Historical editing guidance; exact local entrypoint unavailable",
+    "delivery": "external",
+    "resource": "templates/storyboard.csv"
+  },
+  {
+    "name": "gsap-performance",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/greensock/gsap-skills",
+    "delivery": "bundled",
+    "resource": "skills/gsap-performance/GUIDE.md"
+  },
+  {
+    "name": "gsap-timeline",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/greensock/gsap-skills",
+    "delivery": "bundled",
+    "resource": "skills/gsap-timeline/GUIDE.md"
+  },
+  {
+    "name": "gsap-ad-studio",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "bundled",
+    "resource": "skills/gsap-ad-studio/GUIDE.md"
+  },
+  {
+    "name": "gsap-video",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private Studio production host",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "perfectchart",
+    "phase": "charts and motion",
+    "evidence": "Project instructions recovered; packaged adaptation with original worked example.",
+    "source": "Project or host skill library",
+    "delivery": "bundled",
+    "resource": "skills/perfectchart/GUIDE.md"
+  },
+  {
+    "name": "visualize-data",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Data Analytics plugin",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "kaz-map-animation",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Owner-authorized installation required; the engine and instructions carry an all-rights-reserved notice",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "lemo-opuscar",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/lemomo-ai/lemo-opuscar",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "opus-motion",
+    "phase": "charts and motion",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/GovinduSasanka/opus-motion-library",
+    "delivery": "bundled",
+    "resource": "skills/opus-motion/GUIDE.md"
+  },
+  {
+    "name": "motion-graphics-pro",
+    "phase": "charts and motion",
+    "evidence": "Referenced during production skill discovery.",
+    "source": "Historical motion guidance; exact local entrypoint unavailable",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "3d-modeling-blender",
+    "phase": "charts and motion",
+    "evidence": "Blender requested in production plan; installed skill invocation unconfirmed.",
+    "source": "Blender production host",
+    "delivery": "external",
+    "resource": "templates/chart.csv"
+  },
+  {
+    "name": "imagegen",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Codex system skill",
+    "delivery": "bundled",
+    "resource": "skills/imagegen/GUIDE.md"
+  },
+  {
+    "name": "lovart-api",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/lovartai/lovart-skill",
+    "delivery": "external",
+    "resource": "templates/shot-handoff.md"
+  },
+  {
+    "name": "audio-engineering",
+    "phase": "generation and mix",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "templates/shot-handoff.md"
+  },
+  {
+    "name": "production-supervisor",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private Studio production host",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "thumbnail-design",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private Studio production host",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "vidiq-packaging-studio",
+    "phase": "production and release",
+    "evidence": "vidIQ scoring observed; this named adapter is an alternate entry point.",
+    "source": "vidIQ plugin",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "chrome",
+    "phase": "production and release",
+    "evidence": "Authenticated browser integration used during release.",
+    "source": "Chrome plugin",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "documentary-film",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Project or host skill library",
+    "delivery": "entrypoint",
+    "resource": "../SKILL.md"
+  },
+  {
+    "name": "documentary-finishing",
+    "phase": "production and release",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Private Studio edition",
+    "delivery": "external",
+    "resource": "templates/review.csv"
+  },
+  {
+    "name": "to-spec",
+    "phase": "spec and maintenance",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "https://github.com/mattpocock/skills",
+    "delivery": "bundled",
+    "resource": "skills/to-spec/GUIDE.md"
+  },
+  {
+    "name": "implement-spec",
+    "phase": "spec and maintenance",
+    "evidence": "Inventoried companion to the specification.",
+    "source": "https://github.com/mattpocock/skills",
+    "delivery": "bundled",
+    "resource": "skills/implement-spec/GUIDE.md"
+  },
+  {
+    "name": "skill-creator",
+    "phase": "spec and maintenance",
+    "evidence": "Used for packaging and validation.",
+    "source": "Codex system skill",
+    "delivery": "bundled",
+    "resource": "skills/skill-creator/GUIDE.md"
+  },
+  {
+    "name": "codex-coordinator",
+    "phase": "spec and maintenance",
+    "evidence": "Referenced in the project’s production or packaging commands.",
+    "source": "Codex Coordinator plugin",
+    "delivery": "external",
+    "resource": "../references/production.md"
+  },
+  {
+    "name": "ponytail",
+    "phase": "spec and maintenance",
+    "evidence": "Consulted during planning and maintenance; optional for film production.",
+    "source": "Project or host skill library",
+    "delivery": "external",
+    "resource": "../references/production.md"
+  }
+]

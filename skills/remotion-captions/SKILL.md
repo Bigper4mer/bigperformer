@@ -1,22 +1,41 @@
 ---
 name: remotion-captions
-description: "Use this skill to time captions to a Remotion composition."
+description: Transcribing, displaying and animating captions
 ---
 
-# Time captions to a Remotion composition
+All captions must be processed in JSON. The captions must use the [`Caption`](https://www.remotion.dev/docs/captions/caption.md) type which is the following:
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+```ts
+import type { Caption } from "@remotion/captions";
+```
 
-## Method
+This is the definition:
 
-1. Convert source timestamps to frames using the composition fps and sequence offset.
-2. Group words into readable phrases.
-3. Check first and final word alignment and line wrap at output resolution.
+```ts
+type Caption = {
+  text: string;
+  startMs: number;
+  endMs: number;
+  timestampMs: number | null;
+  confidence: number | null;
+  pageBreakAfter?: boolean;
+};
+```
 
-Check the installed package against [Remotion documentation](https://www.remotion.dev/docs/) before choosing APIs.
+## Generating captions
 
-## Deliverable
+To transcribe video and audio files to generate captions, load the [transcribe-captions.md](transcribe-captions.md) file for more instructions.
 
-Identify the project entry point and relevant composition or package version. Return the smallest change, test command and observed result. Report when the renderer is unavailable.
+## Displaying captions
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+To display captions in your video, load the [display-captions.md](display-captions.md) file for more instructions.
+
+## Importing captions
+
+To import captions from a .srt file, load the [import-srt-captions.md](import-srt-captions.md) file for more instructions.
+
+## Post-creation
+
+After you're done, load this skill: Remotion Best Practices (`remotion-best-practices` skill)
+
+If not already done, open the Remotion Studio, unless instructed otherwise.

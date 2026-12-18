@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "Ai Media Generation"
+  short_description: "Prompt engineering workflows for AI-generated image, video, and audio outputs across modern media models. Use when requests involve gener..."
+  default_prompt: "Use the ai-media-generation skill for this request and follow its SKILL.md workflow."

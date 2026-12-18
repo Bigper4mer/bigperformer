@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Documentary Film"
+  short_description: "Produce a presenter episode with approved Studio assets."
+  default_prompt: "Use $documentary-finishing to storyboard my next presenter episode using our approved brand and performance references."

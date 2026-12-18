@@ -1,21 +1,31 @@
 ---
 name: transcribe
-description: "Use this skill to prepare timecoded transcripts for editing."
+description: Transcribe audio files to text with optional diarization and known-speaker hints. Use when a user asks to transcribe speech from audio/video, extract text from recordings, or label speakers in interviews or meetings.
 ---
 
-# Prepare timecoded transcripts for editing
+# Audio Transcribe
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+Use `scripts/transcribe_diarize.py` for deterministic transcription and optional diarization.
 
-## Method
+## Decision gate
 
-1. Use the best available dialogue source.
-2. Mark speakers, uncertainty, significant sounds and overlaps.
-3. Check names and numbers by ear.
-4. Return an editable transcript with source-relative timestamps and a correction list.
+- Default fast path: `gpt-4o-mini-transcribe` + text output
+- Speaker labels requested: `gpt-4o-transcribe-diarize` + `diarized_json`
 
-## Deliverable
+## Workflow
 
-Return an edit decision with source timecodes, action, reason and verification. Distinguish an untested recommendation from a change verified against the export.
+1. Collect audio paths, format, language hint, and speaker refs.
+2. Validate API key and file constraints.
+3. Run CLI with explicit output path.
+4. Verify transcript quality and labels.
+5. Iterate with one targeted change.
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## Efficiency rules
+
+- Use `--chunking-strategy auto` for long recordings.
+- Use `--out-dir` for multi-file runs.
+- Keep final assets under `output/transcribe/`.
+
+## References
+
+- `references/api.md`

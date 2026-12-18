@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion Motion Graphics"
+  short_description: "Prompt-driven Remotion motion graphics guidance."
+  default_prompt: "Create a Remotion motion graphic from this prompt:"

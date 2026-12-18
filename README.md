@@ -1,35 +1,99 @@
 # bigperformer$
 
-**94 skills for Hyperframes, video editing and short-form storytelling.**
+**94 Codex skills for video production, Hyperframes and editing** · [Download ZIP](https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip) · [Browse all 94](CATALOG.md)
 
-[Browse the catalog](CATALOG.md) · [Download the stack](https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip) · [Start with Content Analyst](skills/content-analyst/SKILL.md)
+## Copy into Codex to install all 94 globally
 
-## Try one edit
-
-Give your assistant a video you can share and this prompt.
-
-> Use $content-analyst to review the first three seconds muted, then trace the promise through the ending with sound. Give me the first timestamp where a viewer could lose the thread, the smallest useful edit, and the moment to protect. Tell me which parts you could actually inspect.
-
-## Install all 94 skills
-
-Download and extract the ZIP. Open a terminal in the extracted folder containing `install.py`. Replace the example path with your existing project folder. The installer uses Python 3.9 or newer and the standard library. It copies files locally, skips existing skill folders and makes no network requests.
-
-```sh
-python3 install.py "/path/to/your/project" --check
-python3 install.py "/path/to/your/project"
+```text
+Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary folder. Extract it and inspect install.py and manifest.json. From the extracted bigperformer folder run python3 install.py --check, then python3 install.py to install all 94 skills globally under ~/.agents/skills. Preserve existing folders. Verify every installed folder against the manifest, list conflicts and tell me how to reload Codex. Do not run individual skills or install third-party services.
 ```
 
-On Windows use `py -3` in place of `python3`. Open the project in a new Codex session and try the example above. If the installer skips a folder, the existing version remains active. Back up and move that folder first if you want to install the bundled version.
+### Only in the current project
 
-## Install selected skills manually
+```text
+Identify my current project root before changing directories. If it is unclear, ask me. Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary directory, extract it and inspect install.py and manifest.json. From the extracted bigperformer directory run python3 install.py --project "<absolute project root>" --check and then repeat without --check using the same verified path. Install all 94 skills only in that project's .agents/skills. Preserve existing folders. Never fall back to a global install. Verify the files and report conflicts.
+```
 
-1. Unzip the download. Open the **skills** folder.
-2. Copy the skill folders you want into `.agents/skills/` inside your project. Keep each folder intact, including references. Check for an existing folder with the same name before copying.
-3. Start a new Codex session in that project. Invoke a skill with `$content-analyst` or its folder name. Other assistants can read the individual SKILL.md files as playbooks.
+**Already installed v1?** The default installer preserves existing folders, including the old summaries. Follow [Upgrade from v1](#upgrade-from-v1) to replace untouched copies with the expanded workflows.
 
-For automatic review, add the following to the project's AGENTS.md after installing Content Analyst.
+## What you get
 
-> Apply $content-analyst when planning, editing, preparing to upload, or reviewing audience-facing video. Check the exact export before upload and compare the published results with a matched baseline when metrics are available. Ask before publishing or spending money.
+Start with a rough cut, a script or a delivery problem. Each [skill folder](skills/) contains a SKILL.md entrypoint. Open its neighboring files for the implementation. The [manifest](manifest.json) records per-folder counts and hashes for all 3,963 packaged files.
+
+| Open a real example | Inside |
+| --- | --- |
+| [Motion Director](skills/motion-director/) | 1,155 files with [templates](skills/motion-director/templates/), previews and [scripts](skills/motion-director/scripts/) |
+| [Creative Director](skills/creative-director/) | 594 files including the [campaign reference library](skills/creative-director/references/legendary-campaigns/) |
+| [Video Shotcraft](skills/video-shotcraft/) | 1,210 files with [demos](skills/video-shotcraft/demos/), components and a workbench |
+| [Content Analyst](skills/content-analyst/) | [Review method](skills/content-analyst/SKILL.md), [measurement](skills/content-analyst/references/measurement.md) and [research](skills/content-analyst/references/research.md) |
+| [Production Supervisor](skills/production-supervisor/) | [Preflight script](skills/production-supervisor/scripts/media_preflight.py), tests, audio, caption and release checks |
+
+## Browse the stack
+
+[Hyperframes](CATALOG.md#hyperframes) · [Editorial](CATALOG.md#editorial) · [Documentary](CATALOG.md#documentary) · [Motion and graphics](CATALOG.md#motion-and-graphics) · [Generation and photography](CATALOG.md#generation-and-photography) · [Delivery and accessibility](CATALOG.md#delivery-and-accessibility) · [Remotion](CATALOG.md#remotion)
+
+<details>
+<summary>Hyperframes · 9</summary>
+
+[video](skills/video/SKILL.md) · [hook-builder](skills/hook-builder/SKILL.md) · [motion-director](skills/motion-director/SKILL.md) · [super-video-maker](skills/super-video-maker/SKILL.md) · [image](skills/image/SKILL.md) · [design-taste-frontend](skills/design-taste-frontend/SKILL.md) · [vox-documentaries](skills/vox-documentaries/SKILL.md) · [papier-mache-story-studio](skills/papier-mache-story-studio/SKILL.md) · [hyperframes-checklist](skills/hyperframes-checklist/SKILL.md)
+
+</details>
+
+<details>
+<summary>Editorial · 17</summary>
+
+[content-analyst](skills/content-analyst/SKILL.md) · [short-form-editorial-video](skills/short-form-editorial-video/SKILL.md) · [video-editing-nle](skills/video-editing-nle/SKILL.md) · [audio-engineering](skills/audio-engineering/SKILL.md) · [video-production](skills/video-production/SKILL.md) · [production-supervisor](skills/production-supervisor/SKILL.md) · [replace-character](skills/replace-character/SKILL.md) · [creative-media-router](skills/creative-media-router/SKILL.md) · [creative-director](skills/creative-director/SKILL.md) · [director-agent](skills/director-agent/SKILL.md) · [shot-director](skills/shot-director/SKILL.md) · [writing-beats](skills/writing-beats/SKILL.md) · [watch](skills/watch/SKILL.md) · [rea-video](skills/rea-video/SKILL.md) · [transcribe](skills/transcribe/SKILL.md) · [vfx-compositing](skills/vfx-compositing/SKILL.md) · [computer-vision-opencv](skills/computer-vision-opencv/SKILL.md)
+
+</details>
+
+<details>
+<summary>Documentary · 14</summary>
+
+[documentary-film](skills/documentary-film/SKILL.md) · [documentary-research](skills/documentary-research/SKILL.md) · [documentary-finishing](skills/documentary-finishing/SKILL.md) · [casefile-cinema](skills/casefile-cinema/SKILL.md) · [vox-director](skills/vox-director/SKILL.md) · [vox-doc-script](skills/vox-doc-script/SKILL.md) · [vox-style-editing](skills/vox-style-editing/SKILL.md) · [image-prompt-writer](skills/image-prompt-writer/SKILL.md) · [motion-graphics-pro](skills/motion-graphics-pro/SKILL.md) · [youtube-downloader](skills/youtube-downloader/SKILL.md) · [b-roll-finder](skills/b-roll-finder/SKILL.md) · [sfx-designer](skills/sfx-designer/SKILL.md) · [newspaper-montage](skills/newspaper-montage/SKILL.md) · [whiteboard-map-drawing](skills/whiteboard-map-drawing/SKILL.md)
+
+</details>
+
+<details>
+<summary>Motion and graphics · 22</summary>
+
+[gsap-video](skills/gsap-video/SKILL.md) · [launch-motion](skills/launch-motion/SKILL.md) · [gsap-ad-studio](skills/gsap-ad-studio/SKILL.md) · [gsap-core](skills/gsap-core/SKILL.md) · [gsap-frameworks](skills/gsap-frameworks/SKILL.md) · [gsap-performance](skills/gsap-performance/SKILL.md) · [gsap-plugins](skills/gsap-plugins/SKILL.md) · [gsap-react](skills/gsap-react/SKILL.md) · [gsap-scrolltrigger](skills/gsap-scrolltrigger/SKILL.md) · [gsap-timeline](skills/gsap-timeline/SKILL.md) · [gsap-utils](skills/gsap-utils/SKILL.md) · [motion-graphics](skills/motion-graphics/SKILL.md) · [opus-motion](skills/opus-motion/SKILL.md) · [route-animation](skills/route-animation/SKILL.md) · [lemo-opuscar](skills/lemo-opuscar/SKILL.md) · [pixelfx](skills/pixelfx/SKILL.md) · [template-prompt-to-motion-graphics-saas](skills/template-prompt-to-motion-graphics-saas/SKILL.md) · [threejs-animation](skills/threejs-animation/SKILL.md) · [threejs-creative-engineering](skills/threejs-creative-engineering/SKILL.md) · [3d-modeling-blender](skills/3d-modeling-blender/SKILL.md) · [scenario-blender-expert](skills/scenario-blender-expert/SKILL.md) · [scenario-blender-grease-pencil](skills/scenario-blender-grease-pencil/SKILL.md)
+
+</details>
+
+<details>
+<summary>Generation and photography · 9</summary>
+
+[ai-media-generation](skills/ai-media-generation/SKILL.md) · [ai-storyboard-director](skills/ai-storyboard-director/SKILL.md) · [cinematic-commercial-workflow](skills/cinematic-commercial-workflow/SKILL.md) · [imagegen](skills/imagegen/SKILL.md) · [lovart-api](skills/lovart-api/SKILL.md) · [produce-ai-video](skills/produce-ai-video/SKILL.md) · [reference-board-recreator](skills/reference-board-recreator/SKILL.md) · [sora](skills/sora/SKILL.md) · [video-shotcraft](skills/video-shotcraft/SKILL.md)
+
+</details>
+
+<details>
+<summary>Delivery and accessibility · 10</summary>
+
+[animated-content](skills/animated-content/SKILL.md) · [audio-descriptions](skills/audio-descriptions/SKILL.md) · [video-accessibility](skills/video-accessibility/SKILL.md) · [video-captions](skills/video-captions/SKILL.md) · [video-optimization](skills/video-optimization/SKILL.md) · [video-thumbnail](skills/video-thumbnail/SKILL.md) · [thumbnail-color-grading](skills/thumbnail-color-grading/SKILL.md) · [thumbnail-design](skills/thumbnail-design/SKILL.md) · [youtube-seo](skills/youtube-seo/SKILL.md) · [yt-package](skills/yt-package/SKILL.md)
+
+</details>
+
+<details>
+<summary>Remotion · 13</summary>
+
+[remotion-best-practices](skills/remotion-best-practices/SKILL.md) · [remotion-captions](skills/remotion-captions/SKILL.md) · [remotion-create](skills/remotion-create/SKILL.md) · [remotion-docs](skills/remotion-docs/SKILL.md) · [remotion-interactivity](skills/remotion-interactivity/SKILL.md) · [remotion-license](skills/remotion-license/SKILL.md) · [remotion-maps](skills/remotion-maps/SKILL.md) · [remotion-markup](skills/remotion-markup/SKILL.md) · [remotion-multimedia](skills/remotion-multimedia/SKILL.md) · [remotion-render](skills/remotion-render/SKILL.md) · [remotion-saas](skills/remotion-saas/SKILL.md) · [remotion-studio](skills/remotion-studio/SKILL.md) · [remotion-upgrade](skills/remotion-upgrade/SKILL.md)
+
+</details>
+
+## From a rough cut to a review
+
+```mermaid
+flowchart LR
+    A[Script or footage] --> B[Content Analyst]
+    B --> C[Hook and edit]
+    C --> D[Motion and sound]
+    D --> E[Mobile review]
+    E -->|Repair| C
+    E -->|Approved| F[Release]
+    F --> G[Compare retention]
+    G --> B
+```
 
 ## Choose a workflow
 
@@ -44,8 +108,46 @@ For automatic review, add the following to the project's AGENTS.md after install
 
 From the repository root, run `python3 tools/clearance.py bounds.json` to try the sample. Replace the sample with your measured union of visible text and checkmarks for each frame in a 1080 × 1920 master. List left, top, right and bottom in pixels, from the first frame through the frame before endExclusive. This conservative test checks coordinates only. Inspect the rendered video on a phone for contrast, reading time and interface changes.
 
+## Try it in Codex
+
+> Use $content-analyst to review the first three seconds muted. Then trace the promise to the payoff with sound. Name the first timestamp where a viewer could lose the thread, the smallest useful edit and the moment to protect. Say what you could inspect.
+
+> Use $motion-director to plan a 12-second launch film from my brief. Show the shot sequence and suitable local templates. Wait for approval before rendering or using paid tools.
+
+For automatic content review, add this rule to your project's AGENTS.md.
+
+> Apply $content-analyst when planning, editing, preparing to upload or reviewing audience-facing video. Review the exact export before upload. Compare performance against a matched baseline once metrics are available. Ask before publishing or spending money.
+
+## Install from a terminal
+
+Use Python 3.9+ and the extracted folder containing install.py. On Windows substitute `py -3` for `python3`. The installer uses the standard library and copies local files. It never installs runtimes or connects to providers.
+
+| Scope | Preview | Install |
+| --- | --- | --- |
+| Global for this user | `python3 install.py --check` | `python3 install.py` |
+| One project | `python3 install.py --project "/path/to/project" --check` | `python3 install.py --project "/path/to/project"` |
+
+The explicit `--global` flag and the original positional project path also work. To install a selection manually, copy whole skill directories into the target .agents/skills folder. Some workflows call neighboring skills.
+
+## Upgrade from v1
+
+Use the destination that holds your original installation. The first releases used project folders. A local v1 copy can take precedence over a global install.
+
+```sh
+python3 install.py --project "/path/to/project" --upgrade --check
+python3 install.py --project "/path/to/project" --upgrade
+```
+
+For a global upgrade omit `--project "/path/to/project"`. The installer compares every existing folder to the known v1 fingerprints. It moves unchanged older versions to a dated or uniquely named backup folder at the selected root before replacing them. Modified folders are preserved. Review conflicts and move any custom version somewhere safe before installing its replacement. The independent route-animation skill replaces the old map summary. If you installed v1, archive that obsolete summary separately.
+
+## Verify and troubleshoot
+
+Open a fresh Codex session in the intended folder and ask for `$content-analyst`. Also try `$motion-director` and ask it to list available templates without running them. Check the reported paths if you already have same-named skills. Re-running the installer skips existing folders. A skip confirms a name collision only. For a checksum failure, download a fresh [release](https://github.com/Bigper4mer/bigperformer/releases/latest) and extract into an empty directory. Keep custom edits outside the downloaded archive. To uninstall, move only the folders installed by this release outside the skills directory.
+
 ## Scope and credits
 
-This portable edition combines detailed guides with compact, independently written task instructions. It includes no client footage, credentials, paid integrations, model weights or bundled vendor runtimes. Use your own assets, approvals and accounts. Install [Hyperframes](https://github.com/heygen-com/hyperframes), [GSAP](https://gsap.com/docs/v3/), [Remotion](https://www.remotion.dev/docs/), [Blender](https://www.blender.org/) or [FFmpeg](https://ffmpeg.org/) only as needed.
+This edition packages 92 adapted source workflows, a standalone [vertical checklist](skills/hyperframes-checklist/) and an original [route animation tool](skills/route-animation/). The restricted third-party map engine is excluded. Private footage, identity presets, workstation inventories, private casebooks and selected sample media are excluded. Supply your own cleared references. Some upstream guides describe optional host tools or external libraries. Read each guide and inspect scripts before execution. Skills do not grant account access, permission to publish or a budget.
 
-Image and video prompting materials are adapted from [Serge Shima’s Visual Skills](https://github.com/smixs/visual-skills) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Entry instructions were shortened and project-specific routing removed. Retain credit and identify changes when sharing those materials. Public source links in individual guides credit the relevant creators. Third-party names describe workflows and do not imply endorsement.
+Install [Hyperframes](https://github.com/heygen-com/hyperframes), [GSAP](https://gsap.com/docs/v3/), [Remotion](https://www.remotion.dev/docs/), [Blender](https://www.blender.org/) or [FFmpeg](https://ffmpeg.org/) only when a workflow calls for them. Some provider workflows require accounts, credentials, paid access or other software. Verify dependencies on your machine.
+
+Serge Shima’s [Visual Skills](https://github.com/smixs/visual-skills) and [Creative Director](https://github.com/smixs/creative-director-skill) are adapted under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Changes include portable routing, metadata normalization and removal of project-specific material. Retain credits when sharing. Individual tools, sample assets and fonts retain their own licenses and attribution. See the [Lemo terms](skills/creative-media-router/references/upstream/lemomo-ai--lemo-opuscar/LICENSE) for restrictions including noncommercial documentation. Review the applicable license before reusing any component commercially.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Graphics"
+  short_description: "Analyze reference motion and build generation prompts"
+  default_prompt: "Use $motion-graphics to analyze this reference video and adapt its motion style into a generation prompt for my brand."

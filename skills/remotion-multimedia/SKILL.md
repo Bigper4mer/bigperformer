@@ -1,22 +1,19 @@
 ---
 name: remotion-multimedia
-description: "Use this skill to inspect audio and video sources."
+description: Interacting with Mediabunny
 ---
 
-# Inspect audio and video sources
+Mediabunny is a multimedia library for dealing with audio and video in the browser.
+Here is a compact overview of its capabilities: https://mediabunny.dev/llms.txt
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+## Getting audio duration
 
-## Method
+See [get-audio-duration.md](get-audio-duration.md) for getting the duration of an audio file in seconds with Mediabunny.
 
-1. Check dimensions, duration, rotation and available tracks with a supported media reader.
-2. Align trim offsets with the composition clock.
-3. Compare first and last decoded frames after export.
+## Getting video dimensions
 
-Check the installed package against [Remotion documentation](https://www.remotion.dev/docs/) before choosing APIs.
+See [get-video-dimensions.md](get-video-dimensions.md) for getting the width and height of a video file with Mediabunny.
 
-## Deliverable
+## Getting video duration
 
-Identify the project entry point and relevant composition or package version. Return the smallest change, test command and observed result. Report when the renderer is unavailable.
-
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+See [get-video-duration.md](get-video-duration.md) for getting the duration of a video file in seconds with Mediabunny.

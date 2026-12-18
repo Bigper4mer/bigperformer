@@ -1,20 +1,45 @@
 ---
 name: video-accessibility
-description: "Use this skill to audit an embedded player."
+description: Use when reviewing templates, rendered HTML, or shared components related to Make videos accessible with captions. Validate the final browser-facing markup, not just the source framework abstraction.
+metadata:
+  category: html
+  priority: high
+  difficulty: intermediate
+  estimatedTime: '30'
+  source: frontendchecklist.io
+  url: https://frontendchecklist.io/rules/html/video-accessibility
 ---
 
-# Audit an embedded player
+# Make videos accessible with captions
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+Videos without captions exclude deaf and hard-of-hearing users, while videos without audio descriptions exclude blind users from understanding visual content.
 
-## Method
+## Quick Reference
 
-1. Check keyboard operation, labels, focus, captions, transcript and description options.
-2. Test full screen and mobile rotation.
-3. Document a reproduction path for each barrier.
+- Always provide accurate closed captions (not auto-generated)
+- Include audio descriptions for visual content
+- Provide text transcripts as an alternative
+- Never autoplay videos with sound
 
-## Deliverable
+## Check
 
-Identify the exact version and placement. Give the observed result, affected timestamp, smallest correction and a repeatable check on the delivery surface.
+Verify videos have accurate closed captions (not auto-generated), audio descriptions for visual content, transcripts, keyboard-accessible pause controls, and no autoplay. Confirm spacebar pauses video without scrolling the page.
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## Fix
+
+Add track elements for captions and audio descriptions, provide text transcripts, implement global pause controls, disable autoplay, and ensure media controls are keyboard accessible with proper focus management.
+
+## Explain
+
+Explain how captions help deaf and hard-of-hearing users, audio descriptions help blind users understand visual content, and pause controls help users with cognitive disabilities who find autoplay disorienting.
+
+## Code Review
+
+Review templates, server-rendered HTML, and shared components that output markup related to Make videos accessible with captions. Flag exact elements, attributes, and routes where the rendered HTML violates the rule.
+
+---
+
+For full implementation details, code examples, and framework-specific guidance,
+see `references/rule.md`.
+
+Rule page: https://frontendchecklist.io/rules/html/video-accessibility

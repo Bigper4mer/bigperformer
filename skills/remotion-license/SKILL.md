@@ -1,22 +1,14 @@
 ---
 name: remotion-license
-description: "Use this skill to review Remotion usage prerequisites."
+description: Find Remotion license information, FAQs, terms, and where to buy a license.
 ---
 
-# Review Remotion usage prerequisites
+# Remotion License
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+For questions about Remotion licensing, read the relevant resource:
 
-## Method
+- [License](https://www.remotion.dev/docs/license.md)
+- [License FAQ](https://www.remotion.dev/docs/license/faq.md)
+- [Terms and Conditions](https://www.remotion.dev/docs/terms.md)
 
-1. Describe the organization, use case and deployment model.
-2. Consult the current official licensing page.
-3. Record applicable terms and unresolved questions without purchasing or accepting agreements.
-
-Check the installed package against [Remotion documentation](https://www.remotion.dev/docs/) before choosing APIs.
-
-## Deliverable
-
-Identify the project entry point and relevant composition or package version. Return the smallest change, test command and observed result. Report when the renderer is unavailable.
-
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+See [License & Pricing](https://www.remotion.dev/docs/license/pricing) to buy a license.

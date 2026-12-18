@@ -1,125 +1,59 @@
 ---
 name: replace-character
-description: "Use this skill to replace a performer while preserving the edit."
+description: Replace a specified character throughout an existing video with a reference-locked character, preserving the source edit, dialogue, camera style, and captions. Use for video URLs or files, character/performance transfer, and resuming replacement jobs. Includes the approved hyperrealistic Studio presenter preset. Not a new-script or voice-cloning workflow.
 ---
 
-# Replace a performer while preserving the edit
-
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
-
-## Method
-
-1. Confirm permission and lock identity references, voice, costume and eyeline.
-2. Mark each appearance including reflections and screens.
-3. Track occlusions and lighting per shot.
-4. Compare entrance, contact and exit frames with the original at speed.
-
-## Deliverable
-
-Return an edit decision with source timecodes, action, reason and verification. Distinguish an untested recommendation from a change verified against the export.
-
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
-
+# Replace Character
 
 Run the replacement through a reviewable local master from one user command. This is an agent-operated workflow: the helper automates preparation and technical verification, not generative VFX or provider authentication.
 
+## Invocation
 
 ```text
+$replace-character VIDEO_URL with the presenter
+$replace-character /path/to/video.mp4 replace TARGET with /path/to/character-lock.json
+$replace-character VIDEO_URL replace TARGET with the presenter; budget 500 credits; upload unlisted
+$replace-character resume /path/to/package
 ```
 
+Natural language such as “replace Michael in this video with our presenter” also activates this skill. `TARGET` identifies the source person; the replacement identifies the desired character. Infer a unique target from footage and the request; ask once if multiple plausible people remain. “Any video” means adapt to the input, not a promise that every shot/provider supports identical replacement.
 
+## Defaults
 
+- New package: descriptive kebab-case folder under `.`. Resume a matching existing job instead of duplicating it.
+- Replacement: use only the supplied character identity, wardrobe and scene references. Require an explicit lock for generation.
 - Preserve every original cut, camera move, bystander, dialogue word, original audio offset/tail, subtitle style/timing, aspect ratio, resolution and native presentation timestamp. Match visible lens/lighting traits; do not invent focal lengths. A CFR review preview is not the timing authority.
+- No new voice, music, branding, outro, thumbnail or upload unless requested. For established remix packaging, use verified artwork in the case study and the thumbnail skill.
 - One selected take per segment; no speculative variants. Keep same-shot handles outside the final edit. No automatic paid retry unless a bounded retry budget is explicitly authorized.
 - Finish the authorized batch without asking “next?” after each good clip. Technical/visual review can be agent-led; final human playback acceptance stays labeled pending.
 
+## Execute
 
+Read [workflow.md](references/workflow.md) for a new replacement. For resume, read the existing job record, selected takes, latest QA and unresolved notes first; load only the affected stage. project continuity notes provides evidence and cautions, not universal settings or new-job authorization.
+
+For a rejected mouth overlay, body/background deformation, audio timing complaint or an approved original-art cutaway, use the production skill's [repair playbook](../production-supervisor/references/repair-playbook.md). Keep the latest accepted master as the revision baseline so later fixes retain earlier approved repairs.
+
+1. **Prepare and inspect.** Use `scripts/workflow.py prepare` for a new package. Review candidate cuts and classify all target appearances, including rear views, blur, pans, partial limbs and foreground occlusion. Scene scores are not final cuts. Maintain one shot map and job record.
+2. **Lock and preflight.** Copy verified identity/wardrobe authorities into the package, inspect them, and distinguish these roles from the new scene anchor. Resolve missing/cloud-only assets before spending. Reuse accepted style; do not silently humanize a cartoon or blend source-actor likeness into a new character. Use the Studio production skill's bounded preflight for the selected path.
 3. **Authorize once, then continue within scope.** Existing approval covers only the same job. New sources do not inherit historical credit approval. Prepare the shot list and quote first; ask once only if scope/cap is missing. The user can include a budget and Unlisted upload in the command. A budget alone does not permit unpriced immediate charging unless the user explicitly accepts that uncertainty. Never invent cost or exceed the approved cap. Check provider status before retrying an uncertain request.
 4. **Generate and composite.** Prefer source-video character replacement plus local matte/holdouts. Motion/performance transfer is a tool or repair, not a substitute for preserving the plate. Generate a diagnostic segment first; if it passes the approved identity/current shot requirements, continue the authorized batch. Follow workflow rules for overlaps and multiple people. Inspect actual results, not provider claims.
 5. **Conform and finish.** Map selected output frames to their original source intervals. Restore unchanged people/props from the plate where possible. Restore captions deterministically after picture acceptance. Keep original audio/timing; change branding only when expressly requested.
+6. **Verify and deliver.** Run `workflow.py verify` on the source-length master plus visual, seam, caption and optical QA. Provide an actual player and versioned MP4. Upload only when requested; verify saved video/channel, visibility and processing. Technical pass, human acceptance and publication are separate states.
 
+## Helpers
 
 ```bash
+python3 ../replace-character/scripts/workflow.py prepare \
   --source 'VIDEO_URL_OR_LOCAL_FILE' --package '/absolute/new-package' \
+  --target 'TARGET' --replacement 'presenter'
+python3 ../replace-character/scripts/workflow.py status --package '/absolute/package'
+python3 ../replace-character/scripts/workflow.py validate-plan --package '/absolute/package'
+python3 ../replace-character/scripts/workflow.py verify \
+  --package '/absolute/package' --master '/absolute/package/final/master-v001.mp4'
 ```
 
+`prepare` saves pristine media/hash/native timing, copies a supplied `--character-lock` when present, detects **candidate** cuts, and creates an unreviewed shot map/resumable record. If the target must first be identified from footage, omit `--target`; it stays unresolved until visual identification is recorded. It never submits generation, authorizes cost, uploads, overwrites an existing job, or passes visual review. `validate-plan` detects gaps, overlaps, unreviewed shots and omitted visible-target replacements. `verify` checks source hash, native frame timing/count, dimensions/color, copied audio packet payload/timing and full decode; it cannot establish identity, lip-sync or untouched bystander pixels. Run `--help` for options.
 
+## Stop conditions
 
 Continue independent authorized work. Pause dependent work for ambiguous target/identity, inaccessible required references, missing/higher spend approval, unresolved paid status, or material visual failure outside the repair budget. Report safety rejections; do not evade them by switching tools/wording. Offer a permitted alternative only within its actual scope. Save the exact next action in the job record. A queue entry, still, partial render, upload attempt or unchecked file is not completion.
-
-
-Use only the affected stage on resume. The source controls the edit/photography; the reference lock controls the replacement.
-
-
-Resolve the local file or URL. Reuse a download only when URL/ID and hash agree. If sign-in is required, use the authorized session and supported tools; do not bypass access controls. An extractor failure is not permission to substitute another upload.
-
-
-Inspect scene candidates around each boundary, start/middle/end, and dense samples around pans/brief appearances. Merge false whip-pan splits; add real cuts the detector missed. Mark `reviewed: true`, `target_visibility: visible|partial|occluded|absent`, and `treatment: replace|composite|preserve`, then run `validate-plan`. A wholly hidden person needs no synthetic layer; use `occluded` where some replacement is still necessary.
-
-Per-generation segments need source range, same-shot control/handle range, selected generated range, explicit frame mapping, acceptance and output hash. Several generation segments within one shot do not create new editorial cuts.
-
-
-Read the production skill's character-continuity reference only for resolving/changing authorities. Its cartoon default does not override the accepted hyperrealistic preset. Verify local bytes/hashes and inspect images. A listing/old URL is not available media. Hydrate/find checksum-identical originals if cloud-only; do not silently substitute a convenient generated face. The bundled accepted film frame is a recoverable performance reference, not proof that unavailable original sheets were verified.
-
-Record camera height/angle, perspective, face scale/eyeline, focus plane, motion/defocus blur, exposure, key/fill, white balance, contrast, grain and compression softness. Label estimates. Avoid studio gloss or oversharp replacement edges on soft television footage. Bystanders retain their original clothing.
-
-
-One approval can cover the planned batch. Record the actual user statement, source/job, permitted provider/model, outputs/attempts, cap/units, retries and optional destination. A preset cap is not authorization. If immediate charging has no quote, disclose once and obtain explicit bounded acceptance. This chat's undisclosed-cost acceptance is not authority for new sources.
-
-Write intent/operation ID and prompt before submission, then save provider IDs/responses immediately. Track `PREPARED`, `SUBMITTING`, `RUNNING`, `UNKNOWN`, `GENERATED`, `REJECTED`, `ACCEPTED`. On uncertainty, query that job/thread against its baseline before retrying. Reserve uncertain cost/attempts until resolved. Provider-reported settings and independently checked facts stay distinct. Never change persistent account mode without user authorization.
-
-
-Use silent source-video controls; original audio stays the assembly master. Pick one diagnostic segment with face movement and a representative camera/occlusion challenge. If it passes accepted identity/current requirements, continue the approved batch without “next?” prompts.
-
-Reuse the accepted diagnostic take in the final assembly for its mapped source span; do not regenerate it merely because it was called a pilot. Plan the uncovered head/tail frames too: a pilot beginning one frame after a shot boundary does not cover that boundary frame.
-
-Start with about one second of shared moving **same-shot** action for internal joins where available. Keep extra tails outside the selected original edit; never borrow across a hard cut. At shot edges use available spans. If the provider requires longer control duration, record any technical held tail outside the used range. Output padding is not a real moving handle. Do not stretch/compress source acting to fill duration increments without explicit acceptance.
-
-Additional bystander references are conditional:
-
-- A target-only matte with source bystander holdout normally needs no new person reference: the source pixels are the authority.
-- If the generated region crosses another face/body, interaction, mirror or reflection, add named source-derived references and holdout/occlusion planning. References alone do not guarantee preservation.
-- Use dense source references for hand-to-shoulder/chest contact, foreground limbs, rear views and shared props. Do not copy a contact hand from a reference onto other moments.
-- A fully defocused partial target can need a local wardrobe/silhouette composite rather than a generated frontal portrait. Disclose retained original silhouettes; do not call those complete identity replacement.
-
-Prefer masks/roto, clean plates and source holdouts over full-frame regeneration for plate preservation. Inspect motion-blurred/transparent edges during playback, not just a checkerboard still.
-
-
-Adapt per segment and attach actual role-labeled inputs:
-
-```text
-Replace only [TARGET] in [SHOT / SOURCE RANGE] with [CHARACTER].
-Source video controls performance, timing, camera and plate.
-[IDENTITY] controls face; [WARDROBE] controls costume/proportions;
-[NEW SOURCE FRAME] controls pose/photography, not poses in other frames.
-Keep other actors, props, environment geometry, camera motion, framing,
-lens softness, blur, lighting, exposure and original actions.
-[Actual starting pose, action, contact/occlusion and final pose.]
-Complete the action at source times within first [USED DURATION].
-[Identify true overlap and any technical padding. Do not stretch action.]
-No extra gesture, cut, freeze, loop, fade, soundtrack, generated captions
-or new logos. Preserve story-bearing labels. Exactly one authorized silent
-result. Return artifact/job IDs and disclosed settings; no fidelity claims.
-```
-
-Compare at corresponding source times: target remnants, identity/wardrobe, phoneme/mouth timing, hands/contact, bystanders, eyeline, camera, lighting/blur and action completion. Preserve failed takes/logs. Repair locally or use only a covered retry; do not accept provider self-description as QA.
-
-
-Preserve audio without synthesis, retiming or mastering. Prefer stream copy and maintain packet payload plus source start/tail. If the container cannot carry the codec, choose a suitable review container or disclose an authorized conversion. Re-encoded audio cannot be called bit-identical.
-
-Captions are deterministic post-production. Inventory verified wording, cue onset/end frames, glyphs, line breaks, placement, fill/keyline/shadow and animation. Keep original pixels on unchanged sections; where replacement crosses text, clean the picture before restoring exact source cue geometry or a source-verified recreation. OCR/transcription proposes boxes/words, not truth. Do not silently correct source wording or guess a font name. Compare all cue first/last frames and phone readability; remove model-generated duplicates.
-
-Preserve branding unless the current request changes it. Overlay cleanup does not authorize erasing story-bearing labels. If authorized, use a clean plate/track/inpaint or an accepted opaque screen-space backing with verified official artwork. Inspect crossings over faces/captions. An appended outro changes the timeline and needs fresh mapping/QA.
-
-
-Preserve integer source PTS. Choose a timescale that represents the actual time base; do not hard-code this case's 16,000 ticks/second. Use `-fps_mode passthrough` for diagnostic raw-frame output as well: default FFmpeg sync can insert duplicates. CFR intermediates are acceptable only with explicit frame mapping and restored final source PTS. Do not automatically interpolate seams.
-
-Match the declared color pipeline. Inspect matrix/primaries/transfer/range after final mux, including bitstream metadata. Never blindly tag HDR/log/wide-gamut footage BT.709. A metadata remux cannot fix incorrectly converted pixels.
-
-
-Visual QA: full-speed shots, every internal join/cut, mouth/hands/contact, matte/occlusion, lens/color/grain, target coverage, original cues, compression and phone layout. Use a real player plus source comparison. Technical pass remains separate from human acceptance; document unresolved limits.
-
-
-
-
-Update one job record: selected local file/hash, technical/visual results, human acceptance, destination URL/visibility/proof and exact next action. Preserve prior masters. Old QA never certifies changed bytes. Latest explicit revision instructions override stale historical top-level notes.

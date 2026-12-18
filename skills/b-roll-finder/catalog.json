@@ -1,0 +1,10 @@
+{
+  "order": 11,
+  "tags": ["b-roll", "footage", "stock", "search", "imagens", "vídeos", "busca"],
+  "locales": {
+    "pt-BR": {
+      "title": "B-Roll Finder",
+      "description": "Encontra B-roll na internet para o que está sendo dito — vídeos e imagens livres para uso — e corta no ponto certo da fala."
+    }
+  }
+}

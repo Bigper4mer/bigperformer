@@ -1,0 +1,6 @@
+interface:
+  display_name: "Studio Thumbnails"
+  short_description: "Recognizable faces and bold, verified Studio covers"
+  default_prompt: "Use $thumbnail-design to create a recognizable, bold thumbnail for this Studio video."
+policy:
+  allow_implicit_invocation: true

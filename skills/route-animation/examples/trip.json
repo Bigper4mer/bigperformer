@@ -1,0 +1,8 @@
+{
+  "seconds": 6,
+  "stops": [
+    {"label": "A", "lon": 177.5, "lat": 49},
+    {"label": "B", "lon": -179.5, "lat": 46},
+    {"label": "C", "lon": -177, "lat": 42}
+  ]
+}

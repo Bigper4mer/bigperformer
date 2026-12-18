@@ -1,21 +1,10 @@
 ---
 name: documentary-film
-description: "Use this skill to build an evidence-led documentary."
+description: Produce a source-led documentary explainer for any topic and brand, from an audio-timed storyboard and selected shots to a checked master, thumbnail and verified delivery.
 ---
 
-# Build an evidence-led documentary
+Open with “What should viewers understand, and who are they?” Use the supplied answer when present. Take brand DNA and optional reference images as inputs. Show one useful decision per turn, with choices such as “Use my narration / Draft a script” or “Use supplied footage / Generate selected shots.” Use an existing scope-matched approval immediately. Record each agreed choice before advancing.
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+Initialize with scripts/start.py and read references/production.md for stage contracts, switches, recovery and provider actions. Run scripts/film.py PROJECT next to resume. Deliver the actual output and report any open visual, audio or external acceptance checks. The installed examples/make_demo.py runs a four-second original harbor study locally.
 
-## Method
-
-1. Write a central question and competing explanations.
-2. Link each material assertion to a source and date.
-3. Cut interviews into a radio edit before adding illustrative footage.
-4. Identify unresolved claims in the review export.
-
-## Deliverable
-
-Return a scene table with time, narration, visual evidence, credit and open questions. Flag unsupported details and unverified usage rights before release.
-
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+For shot construction, source audit or release packaging, open [the production library](library/README.md). Select the relevant recorded prompt, source asset, template or specialist guide for the current stage. Read a bundled guide on demand.

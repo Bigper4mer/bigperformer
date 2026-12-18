@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "id": "changeEvery",
+      "label": "Visual change every",
+      "kind": "number",
+      "value": 3,
+      "hint": "The longest the screen stays without something changing.",
+      "group": "Pacing",
+      "softMin": 1,
+      "softMax": 6,
+      "unit": "s"
+    },
+    {
+      "id": "cameraPush",
+      "label": "Camera push",
+      "kind": "number",
+      "value": 5,
+      "hint": "How much the camera pushes in over a held scene. 0 for a fixed camera.",
+      "group": "Pacing",
+      "softMin": 0,
+      "softMax": 10,
+      "unit": "%"
+    },
+    {
+      "id": "outlineWidth",
+      "label": "Paper outline",
+      "kind": "number",
+      "value": 14,
+      "hint": "Width of the white border added in the editor when a cut-out arrived without one.",
+      "group": "Cut-outs",
+      "softMin": 4,
+      "softMax": 40,
+      "unit": "px"
+    },
+    {
+      "id": "cutoutTilt",
+      "label": "Cut-out tilt",
+      "kind": "number",
+      "value": 3,
+      "hint": "The most a cut-out sits crooked at rest.",
+      "group": "Cut-outs",
+      "softMin": 0,
+      "softMax": 8,
+      "unit": "°"
+    },
+    {
+      "id": "steppedMotion",
+      "label": "Stepped animation",
+      "kind": "toggle",
+      "value": false,
+      "hint": "On: cut-outs move on twos, like stop motion.",
+      "group": "Cut-outs"
+    },
+    {
+      "id": "sfxPerMinute",
+      "label": "Sound effects per minute",
+      "kind": "number",
+      "value": 20,
+      "hint": "Rough density of sound effects. 0 for none.",
+      "group": "Sound",
+      "softMin": 0,
+      "softMax": 40
+    }
+  ]
+}

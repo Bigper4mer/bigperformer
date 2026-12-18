@@ -1,0 +1,15 @@
+6 · SHOT BOARD
+GPT Image 2 — a 12-shot storyboard · attach a scene keyframe
+SHOT BOARD — PROMPT
+Create a single high-resolution, densely packed storyboard reference sheet titled “SHOT BOARD” using the attached photo as the single source keyframe. Generate a sequential 12-shot storyboard that breaks the scene into a coherent visual progression — same character(s), same location, same lighting continuity — as if filmed as continuous coverage. All on-image labels in ENGLISH. Editorial storyboard layout with a dark near-black background, thin yellow neon accent light, faint film-grain overlay, and production-grade storyboard UI. The composition should feel structured but flexible: allow the source keyframe, metadata, shot grid, camera notes, and secondary panels to float into different balanced placements rather than locking them into a fixed left-and-right arrangement. The internal panel composition may vary between generations while preserving clarity, hierarchy, and continuity. Design the board so it adapts cleanly to different aspect ratios.
+Include: A prominent source keyframe or hero scene image, with a detailed metadata block: SCENE · ACT · SHOT COUNT: 12 · RUNTIME ~30s · SETTING: (location) · CHARACTERS: (list) · EMOTIONAL ARC: (e.g. tension → release) · CAMERA STYLE: (handheld / gimbal / static / dolly) · COLOR SCRIPT: (e.g. cool → warm) · EDIT STYLE: (rhythmic / patient / aggressive)
+Also include six content groupings:
+PANEL 01 — SHOT SEQUENCE (12 frames in clear narrative order, each frame labeled with its number and shot type, identical character/location continuity): 01 EXTREME WIDE — WORLD IN · 02 SLOW PUSH-IN ON LOCATION · 03 OVER-THE-SHOULDER ENTRY · 04 FULL MEDIUM — CHARACTER · 05 INSERT — HANDS OR OBJECT · 06 CLOSE-UP REACTION · 07 PROFILE MEDIUM · 08 LOW ANGLE HERO · 09 RACK-FOCUS INSERT · 10 TRACKING SHOT · 11 WIDE — TURN POINT · 12 SLOW PULL-BACK — RESOLUTION.
+PANEL 02 — KEY EMOTIONAL BEATS (3 highlighted dramatic close-ups extracted from the sequence above).
+PANEL 03 — CAMERA NOTES (small icons + text): lens choices, motion, framing, height — 4-5 entries.
+PANEL 04 — LIGHTING CONTINUITY (4 frames showing how light evolves across the scene).
+PANEL 05 — TRANSITION TYPES (5 small visual examples): CUT · MATCH CUT · RACK FOCUS · WHIP-PAN · CROSSFADE.
+PANEL 06 — COLOR PALETTE: 6 swatches with HEX codes derived from the sequence.
+Bottom caption: “Use this shot board as a visual reference for consistent scene breakdown across all generations.”
+Bottom-right tags: STYLE · Cinematic · Realistic · Continuous.
+Style: photorealistic, no illustration. Consistent characters, location, and continuity across every panel. 8K, fine grain, cinematic color grading.

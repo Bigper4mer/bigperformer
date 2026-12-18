@@ -1,0 +1,16 @@
+4 · LOCATION BOARD
+GPT Image 2 — an environment / set · attach a location photo
+LOCATION BOARD — PROMPT
+Create a single high-resolution, densely packed location reference sheet titled “LOCATION BOARD” using the attached photo of the location as the single source of truth for its architecture, atmosphere, lighting, materials and color palette. The space must be identical across every panel — same place, same materials, same era. All on-image labels in ENGLISH. Editorial location-reference board layout with a dark near-black background, thin yellow neon accent light on the far left, faint film-grain overlay, subtle cinematic interface elements, and production-grade location-scout UI. The composition should feel structured but not rigidly fixed: allow the hero location view, metadata, environmental studies, and supporting panels to shift position naturally within the board. The arrangement may vary from generation to generation while remaining readable, balanced, and premium. Design the board so it adapts cleanly to different aspect ratios without depending on a fixed left-column layout.
+Include a prominent hero shot of the location, ideally a wide establishing or defining view, accompanied by a detailed metadata block: NAME · TYPE (street / interior / exterior / forest) · ERA · SCALE (intimate / vast) · ARCHITECTURE: (key features) · MATERIALS: (stone, brick, wood, glass, etc.) · ATMOSPHERE: (busy / quiet / eerie / romantic) · DEFAULT TIME · DEFAULT WEATHER · PURPOSE (e.g. chase sequence, dialogue scene)
+Also include six content groupings:
+PANEL 01 — VIEWS (5 same-location shots, identical lighting): WIDE · MID · TIGHT · ALT ANGLE · OVERHEAD.
+PANEL 02 — TIME OF DAY (4 same-angle shots): DAWN · NOON · DUSK · NIGHT.
+PANEL 03 — DETAILS (2 macros): material/texture close-up · distinctive architectural detail.
+PANEL 04 — SET DRESSING / PROPS (5 isolated prop or signage studies on dark background): 5 key props or signage elements from the location.
+PANEL 05 — WEATHER / MOOD (4 same-angle shots): CLEAR SUNNY · OVERCAST · RAIN-SOAKED · MISTY FOG.
+PANEL 06 — COLOR PALETTE: 6 swatches with HEX codes from the location’s dominant tones.
+Optional subtle interface accents may suggest cinematic surveying or environmental documentation, but should remain secondary to the imagery and never lock the board into a single fixed screen layout.
+Bottom caption: “Use this location board as a visual reference for consistent depiction of the environment across all generations.”
+Bottom-right tags: STYLE · Modern · Realistic · Cinematic.
+Style: photorealistic, no illustration. Consistent location across every panel. 8K, fine grain, cinematic color grading.

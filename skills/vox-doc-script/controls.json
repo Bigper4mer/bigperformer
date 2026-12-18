@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "id": "themeCount",
+      "label": "Themes suggested",
+      "kind": "number",
+      "value": 10,
+      "hint": "How many themes to suggest in the first step.",
+      "group": "Themes",
+      "softMin": 5,
+      "softMax": 20
+    },
+    {
+      "id": "niche",
+      "label": "Channel niche",
+      "kind": "text",
+      "value": "",
+      "hint": "Empty: varied themes (geopolitics, economics, science, history, technology, culture). Filled in: the themes stay inside it.",
+      "group": "Themes"
+    },
+    {
+      "id": "wordsPerMinute",
+      "label": "Words per minute",
+      "kind": "number",
+      "value": 150,
+      "hint": "Pace of the narration. The size of the text is the length times this number.",
+      "group": "Voiceover",
+      "softMin": 120,
+      "softMax": 190
+    }
+  ]
+}

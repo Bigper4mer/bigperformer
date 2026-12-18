@@ -1,22 +1,31 @@
 ---
 name: remotion-studio
-description: "Use this skill to review a composition in Studio."
+description: Preview a Remotion video
 ---
 
-# Review a composition in Studio
+When creating or editing a video, start Studio and open its preview as soon as the project can run, before building the composition. Keep it open while you work so the user can see changes and steer.
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+In Cursor, run Studio without `--no-open` so the browser opens automatically:
 
-## Method
+```bash
+npx remotion studio
+```
 
-1. Start the documented preview command.
-2. Select the requested composition and scrub around cuts.
-3. Compare the same frames in an exported clip and document any differences.
+In other agent clients, you can also let Studio open the browser automatically with the command above. If you have an in-app browser and intend to use it, run:
 
-Check the installed package against [Remotion documentation](https://www.remotion.dev/docs/) before choosing APIs.
+```bash
+npx remotion studio --no-open
+```
 
-## Deliverable
+If the Studio is already opened, the URL will be printed and the command will exit.
+Otherwise, a long-running process will start, and the URL will be printed.
 
-Identify the project entry point and relevant composition or package version. Return the smallest change, test command and observed result. Report when the renderer is unavailable.
+When using `--no-open`, open the exact printed URL in the in-app browser and verify that Studio loads. Once a composition exists, verify that its video preview loads. Do not use `--no-open` if you cannot open the URL in the in-app browser.
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## Useful flags
+
+| Argument          | Purpose                                                                                       |
+| ----------------- | --------------------------------------------------------------------------------------------- |
+| `--log=<level>`   | Set `error`, `warn`, `info` (default), or `verbose` logging.                                  |
+| `--port=<number>` | Request a Studio server port; otherwise Remotion finds a free port.                           |
+| `--force-new`     | Start another Studio instance even when one is already running for the same project and port. |

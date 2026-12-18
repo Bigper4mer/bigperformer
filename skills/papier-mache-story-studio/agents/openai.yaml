@@ -1,0 +1,4 @@
+interface:
+  display_name: "Papier-Mâché Story Studio"
+  short_description: "Rigged paper films from briefs through delivery"
+  default_prompt: "Use $papier-mache-story-studio to turn my brief into a polished, rigged papier-mâché film with synchronized sound and verified delivery."

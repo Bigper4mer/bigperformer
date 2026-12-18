@@ -1,11 +1,11 @@
 ---
 name: hook-builder
-description: "Use when writing, reviewing, or testing the first three seconds of a video, including spoken hooks, on-screen copy, and opening shots for Shorts, Reels, LinkedIn, Facebook, or ads. Also use when explicitly adapting a hook into a social caption or buyer email opener."
+description: Use when writing, reviewing, or testing the first three seconds of a video, including spoken hooks, on-screen copy, and opening shots for Shorts, Reels, LinkedIn, Facebook, or ads. Also use when explicitly adapting a hook into a social caption or buyer email opener.
 ---
 
-# Hook Builder
+# Studio Hook Builder
 
-Turn one audience problem or insight into an opening the rest of the content can actually pay off. Adapted from the Callaway hook-writing transcript used as a reference. The creator's outlier rankings are reported observations in a selected sample, not proof that any format causes better performance.
+Turn one audience problem or insight into an opening the rest of the content can actually pay off. Adapted from the Callaway hook-writing transcript supplied by Editor. The creator's outlier rankings are reported observations in a selected sample, not proof that any format causes better performance.
 
 ## 1. Define the promise and the proof
 

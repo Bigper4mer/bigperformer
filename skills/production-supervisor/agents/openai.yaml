@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Video Production"
+  short_description: "Evidence-locked branded video production workflow"
+  default_prompt: "Use $production-supervisor to build and verify a studio video package."

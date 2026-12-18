@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio GSAP Video"
+  short_description: "Make GSAP and HyperFrames ads for Studio"
+  default_prompt: "Use $gsap-video to make a Studio launch film from this brief, carrying the buyer concern from storyboard to the finished cut."

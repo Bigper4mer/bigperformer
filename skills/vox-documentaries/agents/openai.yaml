@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Documentary Explainers"
+  short_description: "Paper-collage explainers, evidence and motion"
+  default_prompt: "Use $vox-documentaries to make a narrated paper-collage explainer from my brief, with editable visuals and verified sources."

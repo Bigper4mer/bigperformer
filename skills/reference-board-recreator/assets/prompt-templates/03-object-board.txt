@@ -1,0 +1,13 @@
+3 · OBJECT BOARD
+GPT Image 2 — a product / prop / object · attach an object photo
+OBJECT BOARD — PROMPT
+Create a single high-resolution, densely packed product/object reference sheet titled “OBJECT BOARD” using the attached photo of the object as the single source of truth for design, materials, proportions, color and detailing. The object must be identical across every panel — same item, same era, same condition. All on-image labels in ENGLISH. Editorial product-design board layout with a dark near-black background, thin yellow neon accent light, faint film-grain overlay, and premium industrial-design UI. The composition should feel controlled but flexible: allow the main hero product shot, metadata, and detail studies to appear in different balanced positions instead of being fixed to a left-column layout. The panel arrangement can vary subtly between generations while remaining clean, legible, and premium. The board should work well across different aspect ratios.
+Include: A prominent hero product shot, ideally a strong studio angle, accompanied by a detailed metadata block: NAME · ERA · ORIGIN · MATERIAL · DIMENSIONS · WEIGHT · DESCRIPTION: (1-2 lines) · KEY FEATURES: (3-5 bullets) · CONDITION: (pristine / weathered / aged) · PURPOSE: (e.g. ceremonial sword / luxury watch / hero prop)
+Also include four content groupings:
+PANEL 01 — VIEWS (6 angles on a neutral plinth, identical lighting): FRONT · 3/4 LEFT · LEFT SIDE · BACK · 3/4 RIGHT · TOP-DOWN.
+PANEL 02 — DETAILS (4 macros): handle/grip · body/blade · engraving/maker’s mark · edge/wear.
+PANEL 03 — LIGHTING / MOOD (4 same-angle product portraits): SOFT DAYLIGHT · WARM TUNGSTEN · COOL BLUE NIGHT · HARD CINEMATIC SIDE-LIGHT.
+PANEL 04 — COLOR PALETTE: 6 swatches with HEX codes from the object’s surfaces.
+Bottom caption: “Use this product board as a visual reference for consistent depiction of the object across all generations.”
+Bottom-right tags: STYLE · Premium · Realistic · Cinematic.
+Style: photorealistic, no illustration. Consistent object across every panel. 8K, fine grain, cinematic color grading.

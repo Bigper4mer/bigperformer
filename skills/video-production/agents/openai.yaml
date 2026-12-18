@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "Video Production"
+  short_description: "End-to-end AI-assisted video production workflow with scripting, scene planning, Remotion implementation, iteration, and final rendering...."
+  default_prompt: "Use the video-production skill for this request and follow its SKILL.md workflow."

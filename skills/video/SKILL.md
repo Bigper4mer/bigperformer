@@ -1,12 +1,12 @@
 ---
 name: video
+description: Write or repair AI-video prompts, scenes and storyboards. Not needed for routine Studio thumbnail, metadata or export work.
 license: CC-BY-4.0 (attribution required — Serge Shima, github.com/smixs/visual-skills)
-description: Write or repair AI-video prompts, scenes and storyboards.
 ---
 
 # AI Video Prompting
 
-Use for writing or repairing AI-video prompts.
+Use for writing or repairing AI-video prompts. Studio delivery, thumbnails and routine export fixes belong to `$production-supervisor`; do not load this skill just because the task involves a video.
 
 For a bounded prompt revision, reuse the approved scene, model and continuity anchors. Change the requested action/camera/timing detail, check contradictions and duration, and return one ready-to-use prompt. Preserve self-contained identity anchors when prompts will be sent as separate requests.
 

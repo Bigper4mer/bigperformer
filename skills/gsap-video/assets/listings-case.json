@@ -1,0 +1,108 @@
+{
+  "brand": "Studio",
+  "offer": "Local Listings Management — v016 workflow case",
+  "audience": "An owner or operator with inaccurate public listing details",
+  "concern": "Local SEO starts with customers seeing accurate hours for a real location.",
+  "cta": "Tell us which location you want to start with.",
+  "width": 1080,
+  "height": 1920,
+  "fps": 24,
+  "frames": 792,
+  "safe_zone": "organic",
+  "hold_from": 720,
+  "colors": { "bg": "#F7F5F0", "ink": "#18283A", "accent": "#096F72", "muted": "#5B6473" },
+  "claims": {
+    "ownership": {
+      "text": "The client retains ownership of their Google Business Profile.",
+      "source": "Original approved listings project context and v016 narration for this historical cut. Reverify for a new offer.",
+      "status": "confirmed"
+    },
+    "listing": {
+      "text": "The status at 2:15 PM illustrates incorrect business hours.",
+      "source": "Original cut's illustrative listing details and v016 narration.",
+      "status": "illustrative"
+    }
+  },
+  "shots": [
+    {
+      "id": "local-seo",
+      "start": 0,
+      "end": 72,
+      "headline": "LOCAL SEO",
+      "detail": "Start with your hours.",
+      "voice": "For local SEO, start with your hours.",
+      "visual": "Curl Flow background and brand-colored kinetic title.",
+      "motion": "Land Local and SEO against the pulse on the opener's fixed axis.",
+      "sound": "Intro pulse and tactile title landings.",
+      "handoff": "Move from the buyer's concern to the phone screen.",
+      "review": [0, 11, 39, 71]
+    },
+    {
+      "id": "wrong-hours",
+      "start": 72,
+      "end": 169,
+      "headline": "CLOSED?",
+      "detail": "2:15 PM",
+      "voice": "Two fifteen. Your listing says closed.",
+      "visual": "the host and the listing on the branded device plate.",
+      "motion": "Send attention directly to the closed badge and the time.",
+      "sound": "Phone status accent.",
+      "handoff": "One wrong status becomes conflicting directory answers.",
+      "claims": ["listing"],
+      "review": [87, 126, 162]
+    },
+    {
+      "id": "directory-drift",
+      "start": 169,
+      "end": 282,
+      "headline": "SAME BUSINESS.",
+      "detail": "Four different answers.",
+      "voice": "Same business. Four different answers.",
+      "visual": "Directory cards and social cutouts illustrating the spread of inconsistent details.",
+      "motion": "Build density while keeping the buyer's focus on what disagrees.",
+      "sound": "Sparse collision cues support the foreground items.",
+      "handoff": "Carry one row into the audit.",
+      "review": [208, 260]
+    },
+    {
+      "id": "verification",
+      "start": 282,
+      "end": 502,
+      "headline": "CHECK WHAT'S LIVE.",
+      "detail": "Hours, address and phone.",
+      "voice": "We check your hours, address, and phone across directories. If something's off, we flag it and follow through.",
+      "visual": "Scan mismatches, align data and verify live state.",
+      "motion": "Turn UI states on cue. Use the host motion as a brief accent.",
+      "sound": "Scanning bed and verification accents.",
+      "handoff": "Resolve the checks into reporting.",
+      "review": [301, 370, 460, 490]
+    },
+    {
+      "id": "recap",
+      "start": 502,
+      "end": 671,
+      "headline": "YOUR PROFILE.",
+      "detail": "Monthly recap. You keep ownership.",
+      "voice": "You get a monthly recap. Your Google profile stays yours.",
+      "visual": "Reporting and ownership proof before the branded transition.",
+      "motion": "the host and the branded baseball add a physical handoff to the close.",
+      "sound": "Bat crack and flyby land against the picture.",
+      "handoff": "Reveal the brand after the ball clears.",
+      "claims": ["ownership"],
+      "review": [535, 600, 660]
+    },
+    {
+      "id": "close",
+      "start": 671,
+      "end": 792,
+      "headline": "Studio",
+      "detail": "Tell us which location you want to start with.",
+      "voice": "Tell us which location you want to start with.",
+      "visual": "Official lockup, approved contact and the host's reaction.",
+      "motion": "Keep the brand and contact stable through the last reading beat.",
+      "sound": "Contact-card landing and resolved score.",
+      "handoff": "End cleanly.",
+      "review": [700, 754, 791]
+    }
+  ]
+}

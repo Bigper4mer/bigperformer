@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "id": "pileCount",
+      "label": "Sheets in the pile",
+      "kind": "number",
+      "value": 9,
+      "hint": "How many newspaper sheets make the ground.",
+      "group": "Pile",
+      "softMin": 4,
+      "softMax": 16
+    },
+    {
+      "id": "pileTilt",
+      "label": "Pile tilt",
+      "kind": "number",
+      "value": 12,
+      "hint": "The most a sheet of the pile is turned, to either side.",
+      "group": "Pile",
+      "softMin": 0,
+      "softMax": 25,
+      "unit": "°"
+    },
+    {
+      "id": "pileDim",
+      "label": "Pile dim",
+      "kind": "number",
+      "value": 40,
+      "hint": "How much the pile is darkened so the featured sheet stands out.",
+      "group": "Pile",
+      "softMin": 0,
+      "softMax": 80,
+      "unit": "%"
+    },
+    {
+      "id": "blurRadius",
+      "label": "Blur radius",
+      "kind": "number",
+      "value": 22,
+      "hint": "Blur over everything on the sheet except the highlighted phrase.",
+      "group": "Blur",
+      "softMin": 6,
+      "softMax": 40,
+      "unit": "px"
+    },
+    {
+      "id": "blurDim",
+      "label": "Blur dim",
+      "kind": "number",
+      "value": 25,
+      "hint": "How much the blurred part is darkened.",
+      "group": "Blur",
+      "softMin": 0,
+      "softMax": 60,
+      "unit": "%"
+    },
+    {
+      "id": "highlighterColor",
+      "label": "Highlighter colour",
+      "kind": "color",
+      "value": "#ffe100",
+      "hint": "The marker stroke over the words.",
+      "group": "Marks"
+    },
+    {
+      "id": "highlighterOpacity",
+      "label": "Highlighter opacity",
+      "kind": "number",
+      "value": 55,
+      "hint": "Low enough for the letters under it to stay readable.",
+      "group": "Marks",
+      "softMin": 30,
+      "softMax": 80,
+      "unit": "%"
+    },
+    {
+      "id": "circleColor",
+      "label": "Circle colour",
+      "kind": "color",
+      "value": "#e63b2e",
+      "hint": "The hand-drawn pen circle, arrows and underlines.",
+      "group": "Marks"
+    },
+    {
+      "id": "circleThickness",
+      "label": "Circle thickness",
+      "kind": "number",
+      "value": 6,
+      "hint": "Thickness of the pen line.",
+      "group": "Marks",
+      "softMin": 2,
+      "softMax": 14,
+      "unit": "px"
+    },
+    {
+      "id": "strokeTime",
+      "label": "Stroke time",
+      "kind": "number",
+      "value": 400,
+      "hint": "How long a highlighter stroke or a circle takes to draw, when the phrase does not set it.",
+      "group": "Marks",
+      "softMin": 150,
+      "softMax": 900,
+      "unit": "ms"
+    }
+  ]
+}

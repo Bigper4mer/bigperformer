@@ -1,0 +1,4 @@
+interface:
+  display_name: "Replace Character"
+  short_description: "Replace a video character while preserving the edit"
+  default_prompt: "Use $replace-character to replace the target person in this video with the presenter, preserving the original edit, audio, captions, and camera style."

@@ -1,0 +1,5 @@
+version: 1
+interface:
+  display_name: "3D Modeling Blender"
+  short_description: "Build editable Blender scenes, renders and motion references"
+  default_prompt: "Use $3d-modeling-blender to build an editable Blender scene and verify its render."

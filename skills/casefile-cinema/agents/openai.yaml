@@ -1,0 +1,4 @@
+interface:
+  display_name: "Casefile Cinema"
+  short_description: "Deadpan live action meets tense cartoon comedy"
+  default_prompt: "Use $casefile-cinema to create or resume an original mixed-media episode, reusing approved assets and staying within its recorded budget."

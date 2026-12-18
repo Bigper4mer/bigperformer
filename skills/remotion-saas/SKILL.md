@@ -1,22 +1,32 @@
 ---
 name: remotion-saas
-description: "Use this skill to plan an automated rendering application."
+description: Build an app with Remotion
 ---
 
-# Plan an automated rendering application
+One can build apps with Remotion.  
+It is possible to have a simple form and hook it up to a render, or have a complex video editor.
 
-Start from the current brief and available source files. Identify what is approved and what may change. Ask only for missing inputs that affect the result.
+## Choosing a template or a framework
 
-## Method
+We have several templates for SaaS which can be cloned or used as a reference.
+See [Choosing a framework](framework.md) for help choosing a template or framework.
 
-1. Validate bounded render props and allowed asset locations.
-2. Isolate jobs, set concurrency and cost limits and prevent duplicate submissions.
-3. Test a failed render and interrupted delivery.
+## The `<Player>`
 
-Check the installed package against [Remotion documentation](https://www.remotion.dev/docs/) before choosing APIs.
+This component allows embedding a Remotion preview in a React app. See [Player](player.md) for more information about the Player.
 
-## Deliverable
+## Rendering
 
-Identify the project entry point and relevant composition or package version. Return the smallest change, test command and observed result. Report when the renderer is unavailable.
+There are client-side and server-side rendering options available. See [Rendering](rendering.md) for advice on how to choose, and about the Lambda, Vercel, Node.js and Cloudflare options.
 
-Preserve originals. Obtain approval before spending money, distributing files or publishing.
+## With Vue
+
+See https://www.remotion.dev/docs/vue.md for how to use Remotion with Vue.
+
+## Angular
+
+See https://www.remotion.dev/docs/angular.md for how to use Remotion with Angular.
+
+## Svelte
+
+See https://www.remotion.dev/docs/svelte.md for how to use Remotion with Svelte.

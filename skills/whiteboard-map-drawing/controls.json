@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "controls": [
+    {
+      "id": "drawSpeed",
+      "label": "Draw speed",
+      "kind": "number",
+      "value": 500,
+      "hint": "How fast the pen travels along a line, when the sentence does not set it.",
+      "group": "Drawing",
+      "softMin": 200,
+      "softMax": 1200,
+      "unit": "px/s"
+    },
+    {
+      "id": "lineWobble",
+      "label": "Line wobble",
+      "kind": "number",
+      "value": 2,
+      "hint": "How far a hand-drawn line strays from the exact path. 0 for a ruled line.",
+      "group": "Drawing",
+      "softMin": 0,
+      "softMax": 6,
+      "unit": "px"
+    },
+    {
+      "id": "redrawnPoses",
+      "label": "Redrawn poses",
+      "kind": "toggle",
+      "value": false,
+      "hint": "On: the lines are redrawn six times a second, like a drawing shot pose by pose.",
+      "group": "Drawing"
+    }
+  ]
+}
