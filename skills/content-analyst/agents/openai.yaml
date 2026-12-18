@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Analyst"
+  short_description: "Review video retention before upload and after release"
+  default_prompt: "Use $content-analyst to review this cut for viewer drop-off and recommend the smallest useful edit or test."
