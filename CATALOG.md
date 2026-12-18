@@ -85,7 +85,7 @@ Each link opens the actual instructions. Use the containing folder for scripts, 
 - [lovart-api](skills/lovart-api/SKILL.md) — Plan a Lovart production request · [folder](skills/lovart-api/) · 7 files
 - [produce-ai-video](skills/produce-ai-video/SKILL.md) — Produce generated clips from approved scenes · [folder](skills/produce-ai-video/) · 4 files
 - [reference-board-recreator](skills/reference-board-recreator/SKILL.md) — Build an original style board from references · [folder](skills/reference-board-recreator/) · 14 files
-- [sora](skills/sora/SKILL.md) — Prepare a shot for a video model · [folder](skills/sora/) · 14 files
+- [sora](skills/sora/SKILL.md) — Plan shots and inspect exported clips offline (Sora API discontinued) · [folder](skills/sora/) · 14 files
 - [video-shotcraft](skills/video-shotcraft/SKILL.md) — Turn a digital product into a cinematic demo · [folder](skills/video-shotcraft/) · 1210 files
 
 ## Delivery and accessibility

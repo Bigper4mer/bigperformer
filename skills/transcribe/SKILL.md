@@ -9,8 +9,8 @@ Use `scripts/transcribe_diarize.py` for deterministic transcription and optional
 
 ## Decision gate
 
-- Default fast path: `gpt-4o-mini-transcribe` + text output
-- Speaker labels requested: `gpt-4o-transcribe-diarize` + `diarized_json`
+- Default file workflow: `gpt-transcribe` with JSON on the wire and text output locally. Use --response-format json to retain the full response. Use a current OpenAI Python SDK.
+- Speaker labels require --model gpt-4o-transcribe-diarize --response-format diarized_json. This legacy option is scheduled to retire February 26, 2027. Verify availability in the [transcription reference](https://developers.openai.com/api/reference/resources/audio/subresources/transcriptions/methods/create/) before use.
 
 ## Workflow
 

@@ -14,7 +14,9 @@ Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/big
 Identify my current project root before changing directories. If it is unclear, ask me. Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary directory, extract it and inspect install.py and manifest.json. From the extracted bigperformer directory run python3 install.py --project "<absolute project root>" --check and then repeat without --check using the same verified path. Install all 94 skills only in that project's .agents/skills. Preserve existing folders. Never fall back to a global install. Run python3 tools/check_install.py --project "<absolute project root>" with that same path and report conflicts.
 ```
 
-**Already installed v1 or v2.0.0?** The default installer preserves existing folders, including the old summaries. Follow [Upgrade existing skills](#upgrade-existing-skills) to replace untouched copies with the expanded workflows.
+**Already installed an earlier release?** The default installer preserves existing folders, including the old summaries. Follow [Upgrade existing skills](#upgrade-existing-skills) to replace untouched copies with the expanded workflows.
+
+**Service availability** · The [Sora skill](skills/sora/) supports local shot planning and clip inspection. [OpenAI discontinued the Sora API](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation). Image generation and transcription require a compatible SDK, credentials and provider access. Installing skills does not install external applications, purchase credits or enable paid services.
 
 ## What you get
 
@@ -138,7 +140,7 @@ python3 install.py --project "/path/to/project" --upgrade --check
 python3 install.py --project "/path/to/project" --upgrade
 ```
 
-For a global upgrade omit `--project "/path/to/project"`. The installer compares every existing folder to known v1 and v2.0.0 fingerprints. It moves unchanged older versions to a dated or uniquely named backup folder at the selected root before replacing them. Modified folders are preserved. Review conflicts and move any custom version somewhere safe before installing its replacement. The optional demo composer now requires an explicit upload flag and your own S3 bucket. If your copy contains custom settings, preserve them privately and review any differences before using the composer. The independent route-animation skill replaces the old map summary. If you installed v1, archive that obsolete summary separately.
+For a global upgrade omit `--project "/path/to/project"`. The installer compares every existing folder to known fingerprints from earlier releases. It moves unchanged older versions to a dated or uniquely named backup folder at the selected root before replacing them. Modified folders are preserved. Review conflicts and move any custom version somewhere safe before installing its replacement. The optional demo composer now requires an explicit upload flag and your own S3 bucket. If your copy contains custom settings, preserve them privately and review any differences before using the composer. The independent route-animation skill replaces the old map summary. If you installed v1, archive that obsolete summary separately.
 
 ## Verify and troubleshoot
 

@@ -1,44 +1,26 @@
 ---
 name: sora
-description: Use when the user asks to generate, remix, poll, list, download, or delete Sora videos via OpenAI’s video API using the bundled CLI (`scripts/sora.py`), including requests like “generate AI video,” “Sora,” “video remix,” “download video/thumbnail/spritesheet,” and batch video generation; requires `OPENAI_API_KEY` and Sora API access.
+description: Prepare an offline video shot plan, migrate old Sora prompts or inspect an exported Sora clip locally. Explain the discontinued API when asked for live generation, remix, polling or downloads.
 ---
 
-# Sora Video Skill
+# Sora archive and shot planning
 
-Use `scripts/sora.py` for deterministic video generation/remix workflows.
+[OpenAI discontinued the Sora API](https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation) on September 24, 2026. Do not request a key, submit jobs or promise a new Sora video. For a generation request explain the limitation and return a provider-neutral shot plan. Do not switch providers, transfer references or spend credits without authorization.
 
-## Decision gate
+## Turn a brief into a reusable shot
 
-- Video id + change request -> remix
-- Video id + status/assets request -> poll/download
-- Multiple prompts -> batch
-- Otherwise -> create
+Read [prompting](references/prompting.md) for camera vocabulary and [cinematic shots](references/cinematic-shots.md) for coverage. Identify the subject, initial position, one visible action, framing, lens, camera direction, lighting, final frame and duration. Keep approved identity, geometry and audio decisions explicit. Distinguish intended output from a measured export.
 
-## Credit-first defaults
+Run from this folder to save a local plan in a new file. Substitute project-specific values.
 
-- Model default: `sora-2`
-- Start with 4s and standard size
-- Use `sora-2-pro` only when higher fidelity is required
-- Iterate with single-change prompts
-- Keep batch concurrency bounded
+```sh
+python3 scripts/sora.py plan --subject "Paper ferry" --action "Cross from left to right" --camera "Locked overhead" --end "Stop beside the east pier" --seconds 6 --out shot.json
+```
 
-## Workflow
+Use [shot direction](../shot-director/SKILL.md) when multiple shots require continuity. Keep one source of truth for screen direction and do not invent missing footage.
 
-1. Collect prompt, model, size, seconds, and optional reference image.
-2. Validate guardrails and API access before creating jobs.
-3. Run create/remix.
-4. Poll until terminal state.
-5. Download required variant(s) and clean temp files.
+## Inspect an existing export
 
-## Guardrails
+Use `python3 scripts/sora.py inspect /path/to/export.mp4` with FFprobe installed. Compare the measured dimensions, frame rate, duration, audio streams and digest with the expected file. For visual evaluation, inspect the first, middle and last frame plus contact points and edits. Record changes in geometry, texture, gesture and sound separately. Metadata cannot prove identity, rights, authorship or visual quality.
 
-- Require `OPENAI_API_KEY`.
-- Respect API content restrictions.
-- Do not modify `scripts/sora.py` unless user asks.
-
-## References
-
-- `references/cli.md`
-- `references/video-api.md`
-- `references/prompting.md`
-- `references/troubleshooting.md`
+The archived API command forms allow local dry runs for prompt recovery only. Old service examples in reference material are historical. Do not use them as instructions for live access.

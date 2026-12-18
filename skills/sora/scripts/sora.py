@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Create and manage Sora videos with the OpenAI Video API.
+"""Plan shots and inspect local exports offline.
 
 Defaults to sora-2 and a structured prompt augmentation workflow.
 """
@@ -7,6 +7,9 @@ Defaults to sora-2 and a structured prompt augmentation workflow.
 from __future__ import annotations
 
 import argparse
+import hashlib
+import math
+import subprocess
 import asyncio
 import json
 import os
@@ -886,7 +889,7 @@ def _add_json_out(parser: argparse.ArgumentParser) -> None:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="Create and manage videos via the Sora Video API")
+    parser = argparse.ArgumentParser(description="Offline shot planning and clip inspection. Archived API forms are dry-run only.")
     subparsers = parser.add_subparsers(dest="command", required=True)
 
     create_parser = subparsers.add_parser("create", help="Create a new video job")
@@ -952,7 +955,47 @@ def main() -> int:
     batch_parser.add_argument("--fail-fast", action="store_true")
     batch_parser.set_defaults(func=_create_batch)
 
+    plan = subparsers.add_parser("plan", help="Write a new offline shot plan")
+    for field in ("subject", "action", "camera", "end"):
+        plan.add_argument("--" + field, required=True)
+    plan.add_argument("--seconds", required=True, type=float)
+    plan.add_argument("--out", required=True, type=Path)
+    inspect = subparsers.add_parser("inspect", help="Inspect a local export with FFprobe")
+    inspect.add_argument("file", type=Path)
     args = parser.parse_args()
+    if args.command == "plan":
+        shot = {k: getattr(args, k).strip() for k in ("subject", "action", "camera", "end")}
+        if not all(shot.values()) or not math.isfinite(args.seconds) or args.seconds <= 0:
+            parser.error("Use nonempty fields and a positive finite duration")
+        try:
+            with args.out.open("x", encoding="utf-8") as dest:
+                json.dump(dict(shot, seconds=args.seconds, status="plan only"), dest, indent=2)
+                dest.write("\n")
+        except OSError as error:
+            parser.error(str(error))
+        return 0
+    if args.command == "inspect":
+        path = args.file.resolve()
+        if not path.is_file():
+            parser.error("Supply a local video file")
+        try:
+            probe = subprocess.run([
+                "ffprobe", "-v", "error", "-protocol_whitelist", "file",
+                "-show_entries", "stream=codec_type,codec_name,width,height,avg_frame_rate:format=duration",
+                "-of", "json", str(path)], check=True, capture_output=True, timeout=30)
+            info = json.loads(probe.stdout)
+            if not any(t.get("codec_type") == "video" for t in info.get("streams", [])):
+                parser.error("No video stream found")
+            digest = hashlib.sha256()
+            with path.open("rb") as source:
+                for block in iter(lambda: source.read(1048576), b""):
+                    digest.update(block)
+            print(json.dumps(dict(info, sha256=digest.hexdigest()), indent=2))
+        except (OSError, ValueError, subprocess.SubprocessError) as error:
+            parser.error(str(error))
+        return 0
+    if not getattr(args, "dry_run", False):
+        parser.error("Sora API discontinued. Use plan or inspect offline.")
 
     if getattr(args, "concurrency", 1) < 1 or getattr(args, "concurrency", 1) > 10:
         _die("--concurrency must be between 1 and 10")

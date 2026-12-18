@@ -1,3 +1,5 @@
+> Historical reference only. The Sora API is discontinued. Do not send requests or configure access. See the [offline workflow](../SKILL.md).
+
 # CLI reference (`scripts/sora.py`)
 
 This file contains the command catalog for the bundled video generation CLI. Keep `SKILL.md` overview-first; put verbose CLI details here.

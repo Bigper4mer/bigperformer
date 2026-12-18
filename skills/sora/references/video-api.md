@@ -1,3 +1,5 @@
+> Historical reference only. The Sora API is discontinued. Do not send requests or configure access. See the [offline workflow](../SKILL.md).
+
 # Sora Video API quick reference
 
 Keep this file short; the full docs live in the OpenAI platform docs.

@@ -1,3 +1,5 @@
+> Historical reference only. The Sora API is discontinued. Do not send requests or configure access. See the [offline workflow](../SKILL.md).
+
 # Codex network approvals / sandbox notes
 
 This guidance is intentionally isolated from `SKILL.md` because it can vary by environment and may become stale. Prefer the defaults in your environment when in doubt.

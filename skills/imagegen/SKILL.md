@@ -15,7 +15,7 @@ Use `scripts/image_gen.py` for deterministic image generation/editing with credi
 
 ## Credit-first defaults
 
-- Model: `gpt-image-1.5` unless user requests otherwise
+- Model: `gpt-image-2.6-flare` unless user requests otherwise
 - Start with `quality=low` for exploration
 - Increase quality only for final render or text-critical outputs
 - Keep iterations single-change only

@@ -2,9 +2,9 @@
 """Fallback CLI for explicit image generation or editing with GPT Image models.
 
 Used only when the user explicitly opts into CLI fallback mode, or when explicit
-transparent output requires the `gpt-image-1.5` fallback path.
+transparent output requires the `gpt-image-2.6-flare` fallback path.
 
-Defaults to gpt-image-2 and a structured prompt augmentation workflow.
+Defaults to gpt-image-2.6-flare and a structured prompt augmentation workflow.
 """
 
 from __future__ import annotations
@@ -22,7 +22,7 @@ from typing import Any, Dict, Iterable, List, Optional, Tuple
 
 from io import BytesIO
 
-DEFAULT_MODEL = "gpt-image-2"
+DEFAULT_MODEL = "gpt-image-2.6-flare"
 DEFAULT_SIZE = "auto"
 DEFAULT_QUALITY = "medium"
 DEFAULT_OUTPUT_FORMAT = "png"
@@ -174,7 +174,7 @@ def _validate_input_fidelity(input_fidelity: Optional[str]) -> None:
 def _validate_model(model: str) -> None:
     if not model.startswith(GPT_IMAGE_MODEL_PREFIX):
         _die(
-            "model must be a GPT Image model (for example gpt-image-1.5, gpt-image-1, or gpt-image-1-mini)."
+            "model must be a GPT Image model (for example gpt-image-2.6-flare, gpt-image-1, or gpt-image-1-mini)."
         )
 
 
@@ -194,7 +194,7 @@ def _validate_model_specific_options(
     if background == "transparent":
         _die(
             "transparent backgrounds are not supported in gpt-image-2, the latest model. "
-            "Use --model gpt-image-1.5 --background transparent --output-format png instead."
+            "Use --model gpt-image-2.6-flare --background transparent --output-format png instead."
         )
     if input_fidelity is not None:
         _die(
@@ -813,7 +813,7 @@ def _edit(args: argparse.Namespace) -> None:
         "background": args.background,
         "output_format": args.output_format,
         "output_compression": args.output_compression,
-        "input_fidelity": args.input_fidelity,
+        "input_fidelity": None if args.model.startswith("gpt-image-2.6") else args.input_fidelity,
         "moderation": args.moderation,
     }
     payload = {k: v for k, v in payload.items() if v is not None}

@@ -62,11 +62,11 @@
     },
     "documentary-film": {
       "files": 109,
-      "sha256": "da535fbedb66c7a82c817449b0eb4fdf1bc19f39d9f606288b93c612fc9d0a60"
+      "sha256": "ee0695de3fe2498883457239eaddcdd0203c4829d8c1bcf695f6f6306ef13359"
     },
     "documentary-finishing": {
       "files": 108,
-      "sha256": "ae0b6946c635a8c61c4e51610642cd5bdd142ce6703db448fb8637d04370f0ec"
+      "sha256": "5b4e4c496f64a328f57179d038f45babf3569ae5e3c2e7ffbaf798e9dbe271e2"
     },
     "documentary-research": {
       "files": 5,
@@ -130,7 +130,7 @@
     },
     "imagegen": {
       "files": 11,
-      "sha256": "d6be763d9705e956b206bfe455bdde441f7e79ce6c4ea76f246dfcba09939ced"
+      "sha256": "0ec091c58f098cbf63917a70856f635a4826f63b187bcdf843f694c6c633bec9"
     },
     "launch-motion": {
       "files": 3,
@@ -270,7 +270,7 @@
     },
     "sora": {
       "files": 14,
-      "sha256": "1ba3fdc15cd0cd6e3276005e080f27a1fa1c5b0695d594fb5b40db2bcef9cb34"
+      "sha256": "c3fdadeca0e1d087b6fa538f175c90a453e24df8abc38b3c8f842345e6a5a4c5"
     },
     "super-video-maker": {
       "files": 98,
@@ -278,7 +278,7 @@
     },
     "template-prompt-to-motion-graphics-saas": {
       "files": 22,
-      "sha256": "0464b33a49dcef74b63db28f28ca8d84deed354de03654d288bce96ae92cba67"
+      "sha256": "e38c4092e6f28c3de6bd8da4f6016c525285573314444a2ce2b9e7b95d2822ca"
     },
     "threejs-animation": {
       "files": 1,
@@ -298,7 +298,7 @@
     },
     "transcribe": {
       "files": 7,
-      "sha256": "641eca0f3679b3a4c38f234d863c4262fb8d8eb0a867605e03ae6351bc0d2c30"
+      "sha256": "4314068cdba0a053bfb2e078181d9b7682c0ab8b19a8ac10b2fac8d92bcbc6e4"
     },
     "vfx-compositing": {
       "files": 2,
@@ -424,10 +424,12 @@
       "e7446f995eaa1ed94a3dd830e8ecf38b906b0809e8f32050193abde6a452a645"
     ],
     "documentary-film": [
-      "ae06cca7ef7313ca43d2584c207a56b40c5dbda9f588e9dc76e28749fd3c56c1"
+      "ae06cca7ef7313ca43d2584c207a56b40c5dbda9f588e9dc76e28749fd3c56c1",
+      "da535fbedb66c7a82c817449b0eb4fdf1bc19f39d9f606288b93c612fc9d0a60"
     ],
     "documentary-finishing": [
-      "7fc6c476c8da0bedb67f0bb67a198af80cc1639c071ff38b46493e1b5b41b0ee"
+      "7fc6c476c8da0bedb67f0bb67a198af80cc1639c071ff38b46493e1b5b41b0ee",
+      "ae0b6946c635a8c61c4e51610642cd5bdd142ce6703db448fb8637d04370f0ec"
     ],
     "documentary-research": [
       "6b7b40c27951debb8a0fe38f84d02b638567b2eb988c7b9d308d4e025629f079",
@@ -476,7 +478,8 @@
       "337c1eefaab6cbb8c69436b1f37997de86809472a5c6d2406773a38194a7c3b9"
     ],
     "imagegen": [
-      "c672370b7794b930ddf60007ba462b2d805fdf9876c4438157cbfd980db479b2"
+      "c672370b7794b930ddf60007ba462b2d805fdf9876c4438157cbfd980db479b2",
+      "d6be763d9705e956b206bfe455bdde441f7e79ce6c4ea76f246dfcba09939ced"
     ],
     "launch-motion": [
       "810ed4ef15fffadb8d6fd030db44e9e189699e26e099b7325efc94373db9588d"
@@ -581,13 +584,15 @@
       "c0d319dfb22f3f901b5398c4478420a37e2999e04c28f76b8d58f04514859b38"
     ],
     "sora": [
-      "119b74bd0a0fb3b89b61d4f7173cd086b61d42223fae36b03ca066c04fec26ea"
+      "119b74bd0a0fb3b89b61d4f7173cd086b61d42223fae36b03ca066c04fec26ea",
+      "1ba3fdc15cd0cd6e3276005e080f27a1fa1c5b0695d594fb5b40db2bcef9cb34"
     ],
     "super-video-maker": [
       "643950cc6679b1136425098c5d462eeaa941985c24cd31a42a28af36ab520c34",
       "691372f948f802c22cbe893317590a33d6142307f03b217d3bbb4a587059d3b7"
     ],
     "template-prompt-to-motion-graphics-saas": [
+      "0464b33a49dcef74b63db28f28ca8d84deed354de03654d288bce96ae92cba67",
       "9a42234ba975fc9e8f1071bb0e43963314bbdf8890cff29299cf3cc6a09ee084"
     ],
     "threejs-animation": [
@@ -602,7 +607,8 @@
       "9002dc61ff18c6cf83254d351bf3de088fd1f64d69d2fa1c7c58364990a50a25"
     ],
     "transcribe": [
-      "275717ea1325adab15c375611ffa947924b9e3a6b50ac0e701e621de13035174"
+      "275717ea1325adab15c375611ffa947924b9e3a6b50ac0e701e621de13035174",
+      "641eca0f3679b3a4c38f234d863c4262fb8d8eb0a867605e03ae6351bc0d2c30"
     ],
     "vfx-compositing": [
       "a3424ec9d8e2579f8aa2901b274292d0659ad3f1ea655d1975c4fe21d733fb20"

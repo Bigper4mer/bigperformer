@@ -1,3 +1,5 @@
+> Archived method notes. For current model names, parameters and transparent output follow the installed imagegen skill. Use its current defaults.
+
 # Prompting best practices
 
 These prompting principles are shared by both top-level modes of the skill:

@@ -12,7 +12,7 @@ from pathlib import Path
 import sys
 from typing import Any, Dict, List, Optional, Tuple
 
-DEFAULT_MODEL = "gpt-4o-mini-transcribe"
+DEFAULT_MODEL = "gpt-transcribe"
 DEFAULT_RESPONSE_FORMAT = "text"
 DEFAULT_CHUNKING_STRATEGY = "auto"
 MAX_AUDIO_BYTES = 25 * 1024 * 1024
@@ -162,7 +162,11 @@ def _build_payload(
         "response_format": args.response_format,
         "chunking_strategy": args.chunking_strategy,
     }
-    if args.language:
+    if args.model == "gpt-transcribe":
+        payload["response_format"] = "json"
+        if args.language:
+            payload["languages"] = [args.language]
+    elif args.language:
         payload["language"] = args.language
     if args.prompt:
         payload["prompt"] = args.prompt
@@ -251,10 +255,12 @@ def main() -> None:
 
     known_names, known_refs = _parse_known_speakers(args.known_speaker)
     if known_names and "transcribe-diarize" not in args.model:
-        _warn("known-speaker references are only supported for gpt-4o-transcribe-diarize")
+        _die("known-speaker references require gpt-4o-transcribe-diarize")
     payload = _build_payload(args, known_names, known_refs)
 
     if args.dry_run:
+        if known_refs:
+            payload["extra_body"]["known_speaker_references"] = ["redacted"] * len(known_refs)
         print(json.dumps(payload, indent=2))
         return
 

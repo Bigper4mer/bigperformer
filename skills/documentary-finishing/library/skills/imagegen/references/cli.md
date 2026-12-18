@@ -1,3 +1,5 @@
+> Archived method notes. For current model names, parameters and transparent output follow the installed imagegen skill. Use its current defaults.
+
 # CLI reference (`scripts/image_gen.py`)
 
 This file is for the fallback CLI mode only. Read it when the user explicitly asks to use `scripts/image_gen.py` / CLI / API / model controls, or after the user explicitly confirms that a transparent-output request should use the `gpt-image-1.5` true-transparency fallback path.

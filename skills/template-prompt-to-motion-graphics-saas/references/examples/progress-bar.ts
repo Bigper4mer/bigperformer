@@ -72,7 +72,6 @@ export const MyAnimation = () => {
               height: "100%",
               background: "linear-gradient(90deg, #10b981, #34d399)",
               borderRadius: 12,
-              transition: "width 0.1s ease-out",
             }}
           />
         </div>

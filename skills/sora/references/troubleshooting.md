@@ -1,3 +1,5 @@
+> Historical reference only. The Sora API is discontinued. Do not send requests or configure access. See the [offline workflow](../SKILL.md).
+
 # Troubleshooting
 
 ## Job fails with size or seconds errors

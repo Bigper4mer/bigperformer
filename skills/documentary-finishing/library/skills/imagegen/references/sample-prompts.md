@@ -1,3 +1,5 @@
+> Archived method notes. For current model names, parameters and transparent output follow the installed imagegen skill. Use its current defaults.
+
 # Sample prompts (copy/paste)
 
 These prompt recipes are shared across both top-level modes of the skill:
