@@ -2,7 +2,7 @@
 
 **94 skills for Hyperframes, video editing and short-form storytelling.**
 
-[Browse the catalog](CATALOG.md) · [Download the stack](https://github.com/Bigper4mer/bigperformer/archive/refs/heads/main.zip) · [Start with Content Analyst](skills/content-analyst/SKILL.md)
+[Browse the catalog](CATALOG.md) · [Download the stack](https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip) · [Start with Content Analyst](skills/content-analyst/SKILL.md)
 
 ## Try one edit
 
@@ -10,7 +10,18 @@ Give your assistant a video you can share and this prompt.
 
 > Use $content-analyst to review the first three seconds muted, then trace the promise through the ending with sound. Give me the first timestamp where a viewer could lose the thread, the smallest useful edit, and the moment to protect. Tell me which parts you could actually inspect.
 
-## Install
+## Install all 94 skills
+
+Download and extract the ZIP. Open a terminal in the extracted folder containing `install.py`. Replace the example path with your existing project folder. The installer uses Python 3.9 or newer and the standard library. It copies files locally, skips existing skill folders and makes no network requests.
+
+```sh
+python3 install.py "/path/to/your/project" --check
+python3 install.py "/path/to/your/project"
+```
+
+On Windows use `py -3` in place of `python3`. Open the project in a new Codex session and try the example above. If the installer skips a folder, the existing version remains active. Back up and move that folder first if you want to install the bundled version.
+
+## Install selected skills manually
 
 1. Unzip the download. Open the **skills** folder.
 2. Copy the skill folders you want into `.agents/skills/` inside your project. Keep each folder intact, including references. Check for an existing folder with the same name before copying.
