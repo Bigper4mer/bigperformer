@@ -214,7 +214,7 @@
     },
     "remotion-maps": {
       "files": 22,
-      "sha256": "034f229b06b54415682058c693158b348031145ae4d93c41de2916d6157540c1"
+      "sha256": "ac81753b83f618050a9bbbf32fe97539d9199e0753ebd8d900303f8dc2a4e0bd"
     },
     "remotion-markup": {
       "files": 58,
@@ -544,6 +544,7 @@
       "b5b2e30abdb961d6c2c509b84b18aae6ec88c50df54ea48802dfa73a077a13a7"
     ],
     "remotion-maps": [
+      "034f229b06b54415682058c693158b348031145ae4d93c41de2916d6157540c1",
       "85b4be0db044cee1b26da83b3c5116ce1f3caa20afc149f82739123460408f36"
     ],
     "remotion-markup": [

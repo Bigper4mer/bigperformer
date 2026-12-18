@@ -10,7 +10,7 @@ Every technique directory is self-contained and may be removed without breaking 
 
 ## [Static map](techniques/static-map/TECHNIQUE.md)
 
-- Requires you grab a satellite image and mount it in a `<Img>` tag, and animate on top
+- Place a licensed map or your own diagram in public/ at render size. Use CanvasImage with staticFile() for the fixed base and animate markers on separate layers.
 
 ## [Mapbox](techniques/mapbox/TECHNIQUE.md)
 
@@ -21,7 +21,7 @@ Every technique directory is self-contained and may be removed without breaking 
 
 ## [MapLibre](techniques/maplibre/TECHNIQUE.md)
 
-- Requires no API key, fully free
+- The renderer needs no API key. Check your tile provider’s terms, attribution, limits and key requirements.
 - Does not include 3D building
 
 ## [MapTiler](techniques/maptiler/TECHNIQUE.md)
