@@ -94,8 +94,7 @@ remembered operator, brush name or API.
    front/side/three-quarter/low) and open it with the image reader. Experts orbit constantly; the
    review sheet is the agent's orbit. Every image read stays in the agent's context: for quick looks
    use `render_still` at about 768 px wide or `screenshot_viewport`, and keep review sheets near
-   1600 px (`res=400` for four views and three modes). Judge with the domain's
-   `references/critique.md`.
+   1600 px (`res=400` for four views and three modes). If a domain-specific critique guide is installed, apply it. Otherwise inspect the silhouette, scale, deformation, edge flow, surface transitions and lighting in the review views.
 5. **Fix before advancing.** A problem found at blockout costs one script; found after texturing it
    costs the stage.
 6. **Deliver with evidence:** run the delivery gate (`bx_audit.deliverable`, below) on the parts of

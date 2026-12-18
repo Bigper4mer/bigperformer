@@ -37,8 +37,8 @@ Resolve sources/ relative to your own optional checkout directory. Resolve sibli
 - pixelfx commands run in its local checkout. Shotcraft references, cards, component code, templates and workbench live in the installed skill, not in a new business project. Copy only selected components into a new project. Prompt collections are references, not executable skills or verified production outcomes. `opus-video-prompts` has no license file in the reviewed tree; avoid redistributing its text or assets without clarifying terms.
 - For Manim, locate or install the CLI in a project environment first. Test a short scene with `manim render -ql scene.py SceneName`.
 - Inspect the target package and lockfile before choosing dependency versions. React 18/Fiber 8 requires Rapier 1; the reviewed Rapier 2 requires React 19/Fiber 9. Check actual peer requirements for postprocessing. Use project-local locked dependencies rather than changing an existing production app to match a toolkit.
-- Blender's stdio MCP is configured with a pinned package and telemetry disabled. Registration and MCP handshake are distinct from an active Blender connection. Check `get_addon_status` before scene operations. Save/inspect the user's scene, keep the unauthenticated addon socket on loopback, and do not activate paid generators or external sharing. If the client has not reloaded the new MCP entry, use the documented local CLI or report that a new Codex session is required.
+- Check whether a Blender bridge is configured, then verify its connection before any scene operation. Without a bridge use the installed Blender CLI. Preserve the input scene and check the output independently.
 
 ## Verify the selected output
 
-Check the current host for each required command, plugin and checkout. A registry entry only identifies an upstream source.
+For a current local inventory, run `python3 scripts/audit_skills.py --project PROJECT --output PRIVATE_PATH` from this skill with PyYAML installed. Use a new output file outside the installation and keep it private. Check the current host for each required command, plugin and checkout. A registry entry only identifies an upstream source.

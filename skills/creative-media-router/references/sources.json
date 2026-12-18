@@ -8,7 +8,7 @@
       "name": "lemo-opuscar",
       "use": "stylized code-rendered films",
       "reviewed_commit": "f9e204293930952b61ba921cd8944d05f121beee",
-      "upstream_license": "mixed; see local LICENSE snapshot and additional client-film permission"
+      "upstream_license": "mixed; see included LICENSE snapshot and verify terms for your use"
     },
     {
       "repo": "mrdoob/three.js",

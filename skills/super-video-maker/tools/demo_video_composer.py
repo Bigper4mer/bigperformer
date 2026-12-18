@@ -41,7 +41,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from dotenv import load_dotenv
 
 REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
-load_dotenv(os.path.join(REPO_ROOT, ".env"))
+load_dotenv(os.path.join(os.path.dirname(REPO_ROOT), ".env"), override=False)
 
 logger = logging.getLogger("demo_video_composer")
 logging.basicConfig(
@@ -51,9 +51,9 @@ logging.basicConfig(
 )
 
 ELEVENLABS_API_KEY = os.getenv("ELEVENLABS_API_KEY", "")
-DEFAULT_VOICE_ID = ""
+DEFAULT_VOICE_ID = os.getenv("ELEVENLABS_VOICE_ID", "")
 
-DEMO_VIDEOS_DIR = os.path.join(REPO_ROOT, "demo_videos")
+DEMO_VIDEOS_DIR = os.path.join(os.getcwd(), "demo_videos")
 
 CANVAS_W = 2560
 CANVAS_H = 1440
@@ -106,6 +106,8 @@ def generate_narration(
     Generate voiceover audio from script using ElevenLabs.
     Returns (audio_path, word_timestamps).
     """
+    if not voice_id:
+        raise ValueError("Supply a voice_id or set ELEVENLABS_VOICE_ID")
     if not ELEVENLABS_API_KEY:
         raise ValueError("ELEVENLABS_API_KEY not set in .env")
 
@@ -195,8 +197,10 @@ def _characters_to_words(characters, starts, ends):
 
 def upload_to_s3(local_path: str, s3_key: str) -> Optional[str]:
     """Upload a file to S3 and return its public URL."""
+    bucket = os.getenv("AWS_S3_BUCKET", "").strip()
+    if not bucket:
+        raise ValueError("Set AWS_S3_BUCKET before opting into upload")
     try:
-        bucket = os.getenv("AWS_S3_BUCKET", "aiagentassets")
         region = os.getenv("AWS_REGION", "us-east-1")
 
         s3 = boto3.client(
@@ -330,7 +334,7 @@ SOUNDTRACKS_S3_BASE_URL = os.getenv("SOUNDTRACKS_S3_BASE_URL", "")
 if not SOUNDTRACKS_S3_BASE_URL:
     try:
         _region = os.getenv("AWS_REGION", "us-east-1")
-        _bucket = os.getenv("AWS_S3_BUCKET", "aiagentassets")
+        _bucket = os.getenv("AWS_S3_BUCKET", "").strip()
         if _bucket:
             SOUNDTRACKS_S3_BASE_URL = f"https://{_bucket}.s3.{_region}.amazonaws.com/soundtracks"
     except Exception:
@@ -613,7 +617,7 @@ def compose_demo_video(
     add_bgm: bool = True,
     bgm_filename: str = DEFAULT_BGM_FILENAME,
     bgm_volume: float = 0.12,
-    upload_s3: bool = True,
+    upload_s3: bool = False,
 ) -> Dict:
     """
     Compose a polished demo video from raw screen recording.
@@ -629,6 +633,8 @@ def compose_demo_video(
 
     Returns dict with: output_path, duration, s3_url, subtitle_path, etc.
     """
+    if upload_s3 and not os.getenv("AWS_S3_BUCKET", "").strip():
+        raise ValueError("Set AWS_S3_BUCKET before opting into upload")
     import ffmpeg as ffmpeg_lib
 
     os.makedirs(DEMO_VIDEOS_DIR, exist_ok=True)
@@ -1016,7 +1022,7 @@ def compose_from_recording(
     add_bgm: bool = True,
     bgm_filename: str = DEFAULT_BGM_FILENAME,
     bgm_volume: float = 0.12,
-    upload_s3: bool = True,
+    upload_s3: bool = False,
 ) -> Dict:
     """
     Full pipeline: optionally auto-generate narration script, then compose

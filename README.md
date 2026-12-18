@@ -5,20 +5,20 @@
 ## Copy into Codex to install all 94 globally
 
 ```text
-Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary folder. Extract it and inspect install.py and manifest.json. From the extracted bigperformer folder run python3 install.py --check, then python3 install.py to install all 94 skills globally under ~/.agents/skills. Preserve existing folders. Verify every installed folder against the manifest, list conflicts and tell me how to reload Codex. Do not run individual skills or install third-party services.
+Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary folder. Extract it and inspect install.py and manifest.json. From the extracted bigperformer folder run python3 install.py --check, then python3 install.py to install all 94 skills globally under ~/.agents/skills. Preserve existing folders. Run python3 tools/check_install.py, list conflicts and tell me how to reload Codex. Do not run individual skills or install third-party services.
 ```
 
 ### Only in the current project
 
 ```text
-Identify my current project root before changing directories. If it is unclear, ask me. Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary directory, extract it and inspect install.py and manifest.json. From the extracted bigperformer directory run python3 install.py --project "<absolute project root>" --check and then repeat without --check using the same verified path. Install all 94 skills only in that project's .agents/skills. Preserve existing folders. Never fall back to a global install. Verify the files and report conflicts.
+Identify my current project root before changing directories. If it is unclear, ask me. Download https://github.com/Bigper4mer/bigperformer/releases/latest/download/bigperformer.zip into a fresh temporary directory, extract it and inspect install.py and manifest.json. From the extracted bigperformer directory run python3 install.py --project "<absolute project root>" --check and then repeat without --check using the same verified path. Install all 94 skills only in that project's .agents/skills. Preserve existing folders. Never fall back to a global install. Run python3 tools/check_install.py --project "<absolute project root>" with that same path and report conflicts.
 ```
 
-**Already installed v1?** The default installer preserves existing folders, including the old summaries. Follow [Upgrade from v1](#upgrade-from-v1) to replace untouched copies with the expanded workflows.
+**Already installed v1 or v2.0.0?** The default installer preserves existing folders, including the old summaries. Follow [Upgrade existing skills](#upgrade-existing-skills) to replace untouched copies with the expanded workflows.
 
 ## What you get
 
-Start with a rough cut, a script or a delivery problem. Each [skill folder](skills/) contains a SKILL.md entrypoint. Open its neighboring files for the implementation. The [manifest](manifest.json) records per-folder counts and hashes for all 3,963 packaged files.
+Start with a rough cut, a script or a delivery problem. Each [skill folder](skills/) contains a SKILL.md entrypoint. Open its neighboring files for the implementation. The [manifest](manifest.json) records per-folder counts and hashes for all 3,976 packaged files.
 
 | Open a real example | Inside |
 | --- | --- |
@@ -129,7 +129,7 @@ Use Python 3.9+ and the extracted folder containing install.py. On Windows subst
 
 The explicit `--global` flag and the original positional project path also work. To install a selection manually, copy whole skill directories into the target .agents/skills folder. Some workflows call neighboring skills.
 
-## Upgrade from v1
+## Upgrade existing skills
 
 Use the destination that holds your original installation. The first releases used project folders. A local v1 copy can take precedence over a global install.
 
@@ -138,9 +138,12 @@ python3 install.py --project "/path/to/project" --upgrade --check
 python3 install.py --project "/path/to/project" --upgrade
 ```
 
-For a global upgrade omit `--project "/path/to/project"`. The installer compares every existing folder to the known v1 fingerprints. It moves unchanged older versions to a dated or uniquely named backup folder at the selected root before replacing them. Modified folders are preserved. Review conflicts and move any custom version somewhere safe before installing its replacement. The independent route-animation skill replaces the old map summary. If you installed v1, archive that obsolete summary separately.
+For a global upgrade omit `--project "/path/to/project"`. The installer compares every existing folder to known v1 and v2.0.0 fingerprints. It moves unchanged older versions to a dated or uniquely named backup folder at the selected root before replacing them. Modified folders are preserved. Review conflicts and move any custom version somewhere safe before installing its replacement. The optional demo composer now requires an explicit upload flag and your own S3 bucket. If your copy contains custom settings, preserve them privately and review any differences before using the composer. The independent route-animation skill replaces the old map summary. If you installed v1, archive that obsolete summary separately.
 
 ## Verify and troubleshoot
+
+Run `python3 tools/check_install.py` for a global install or `python3 tools/check_install.py --project "/path/to/project"` for a project. This compares every file with the release, including scripts, templates and assets. It lists missing, modified and extra files. Generated caches and your own configuration can also cause differences. Review them before upgrading. The checker does not invoke paid services or test dependencies.
+
 
 Open a fresh Codex session in the intended folder and ask for `$content-analyst`. Also try `$motion-director` and ask it to list available templates without running them. Check the reported paths if you already have same-named skills. Re-running the installer skips existing folders. A skip confirms a name collision only. For a checksum failure, download a fresh [release](https://github.com/Bigper4mer/bigperformer/releases/latest) and extract into an empty directory. Keep custom edits outside the downloaded archive. To uninstall, move only the folders installed by this release outside the skills directory.
 

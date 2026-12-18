@@ -5,6 +5,18 @@ description: Create or customize narrated editorial explainers with textured pap
 
 # Editorial documentary explainers
 
+## Start a project
+
+The [local starter](starter/vox.py) creates an editable 20-second style study with five schematic backgrounds. Use your own cleared textures and voice for production. Set SKILL_DIR to the absolute folder containing this guide. From a writable workspace outside the installation run
+
+```sh
+python3 "$SKILL_DIR/starter/vox.py" check
+python3 "$SKILL_DIR/starter/vox.py" new tide-study --title "How tides move" --seconds 60
+python3 "$SKILL_DIR/starter/vox.py" preview tide-study
+```
+
+Open tide-study/index.html. Update style.json and rerun preview to refresh the project settings. The seconds argument records the intended film length. It does not time the demo to narration. Keep the synthetic chart out of factual claims.
+
 ## Start from the request
 
 - Create a working directory with a brief, sources, narration, a frame-indexed shot list and an assets folder. Record canvas, duration and frame rate. Prototype a five-second segment using a headline, a paper layer and a single map or chart before investing in the full timeline.
@@ -17,15 +29,15 @@ Paths below are relative to the parent skills directory. Read a selected guide f
 
 | Need | Reference |
 |---|---|
-| Narration structure | `vox-doc-script/SKILL.md` |
-| Paper-collage staging and pacing | `vox-style-editing/SKILL.md` |
-| Typography, curves, cameras and charts | `motion-graphics-pro/SKILL.md` and its `references/easing.md` |
-| Photo/cut-out prompt specifications | `image-prompt-writer/SKILL.md` |
-| Real images and footage | `b-roll-finder/SKILL.md` |
-| Document pile, selective focus and annotation | `newspaper-montage/SKILL.md` |
-| Geographic maps and routes | `whiteboard-map-drawing/SKILL.md` |
-| Sound placement | `sfx-designer/SKILL.md` and `assets/CREDITS.md` |
-| Explicit request to import a YouTube source | `youtube-downloader/SKILL.md`; verify rights and installed tools first |
+| Narration structure | [vox-doc-script](../vox-doc-script/SKILL.md) |
+| Paper-collage staging and pacing | [vox-style-editing](../vox-style-editing/SKILL.md) |
+| Typography, curves, cameras and charts | [motion-graphics-pro](../motion-graphics-pro/SKILL.md) and its `references/easing.md` |
+| Photo/cut-out prompt specifications | [image-prompt-writer](../image-prompt-writer/SKILL.md) |
+| Real images and footage | [b-roll-finder](../b-roll-finder/SKILL.md) |
+| Document pile, selective focus and annotation | [newspaper-montage](../newspaper-montage/SKILL.md) |
+| Geographic maps and routes | [whiteboard-map-drawing](../whiteboard-map-drawing/SKILL.md) |
+| Sound placement | [sfx-designer](../sfx-designer/SKILL.md) and `assets/CREDITS.md` |
+| Explicit request to import a YouTube source | [youtube-downloader](../youtube-downloader/SKILL.md); verify rights and installed tools first |
 
 ## Adapt to the actual runtime
 

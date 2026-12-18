@@ -53,7 +53,7 @@ def install():
     mode.add_argument("--global", dest="user", action="store_true", help="Install for this user (default)")
     mode.add_argument("--project", help="Install only for the specified project")
     parser.add_argument("--check", action="store_true", help="Preview the operation without writing")
-    parser.add_argument("--upgrade", action="store_true", help="Back up and replace only intact v1 folders")
+    parser.add_argument("--upgrade", action="store_true", help="Back up and replace only unchanged older releases")
     args = parser.parse_args()
     if args.path is not None and (args.project is not None or args.user):
         parser.error("Choose one destination.")
@@ -74,18 +74,18 @@ def install():
             parser.error(f"Expected a direct directory at {part}")
     manifest = check_source()
     print("Destination", target)
-    pending, preserve, upgrades = [], [], []
+    pending, preserve, upgrades = [], [], {}
     for name in manifest["skills"]:
         dest = target / name
         if not os.path.lexists(dest):
             pending.append(name)
         elif args.upgrade and not dest.is_symlink() and dest.is_dir() and name in manifest["legacy"]:
             try:
-                original = fingerprint(inventory(dest)) == manifest["legacy"][name]
+                original = fingerprint(inventory(dest))
             except (ValueError, OSError):
-                original = False
-            if original and manifest["legacy"][name] != manifest["skills"][name]["sha256"]:
-                upgrades.append(name)
+                original = None
+            if original in manifest["legacy"][name]:
+                upgrades[name] = original
             else:
                 preserve.append(name)
         else:
@@ -101,7 +101,7 @@ def install():
         backup = Path(tempfile.mkdtemp(prefix="bigperformer-backup-", dir=base))
         print("Previous versions:", backup)
     installed, failed = [], []
-    for name in pending + upgrades:
+    for name in pending + list(upgrades):
         dest = target / name
         try:
             target.mkdir(exist_ok=True, parents=True)
@@ -111,7 +111,7 @@ def install():
                 if fingerprint(inventory(staged)) != manifest["skills"][name]["sha256"]:
                     raise ValueError("Copy verification failed")
                 if name in upgrades:
-                    if fingerprint(inventory(dest)) != manifest["legacy"][name]:
+                    if fingerprint(inventory(dest)) != upgrades[name]:
                         raise ValueError("Existing folder changed since preview")
                     dest.rename(backup / name)
                 try:

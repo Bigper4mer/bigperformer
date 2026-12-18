@@ -13,7 +13,7 @@ metadata:
 
 # Lovart media workflow
 
-Use the installed runner at `scripts/agent_skill.py` relative to this skill. Check that it exists before calling it. The compatibility skill under `~/.agents/skills/lovart-api` forwards to this canonical installation; do not maintain a second provider implementation.
+Use the runner at [scripts/agent_skill.py](scripts/agent_skill.py) relative to this skill. Verify the selected installation before invoking it. Check for credentials without printing values.
 
 ## Boundaries and dependencies
 
@@ -32,7 +32,7 @@ Use the installed runner at `scripts/agent_skill.py` relative to this skill. Che
 4. Resolve and inspect the actual input images. Upload only selected references with `upload --file PATH`; do not pass an asset URL from a different project merely because it is available.
 5. Relay the user's request faithfully, plus the minimum verified production constraints: reference roles, output count/type, exact copy, budget, and exclusions. Carry corrections into the new request explicitly. A vague request without identity constraints is insufficient for locked-character work. Do not invent creative claims or extra deliverables.
 
-For Studio character work, first read the production skill's `references/character-voice-continuity.md` and `references/thumbnail-release.md`. Attach the actual authoritative identity and wardrobe references; a generated scene is not a substitute. Do not attach a rejected style as identity guidance.
+For Studio character work, first read the production skill's [character-voice-continuity](../production-supervisor/references/character-voice-continuity.md) and [thumbnail-release](../production-supervisor/references/thumbnail-release.md). Attach the actual authoritative identity and wardrobe references; a generated scene is not a substitute. Do not attach a rejected style as identity guidance.
 
 ## Paid generation and approvals
 

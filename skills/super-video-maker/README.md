@@ -126,7 +126,7 @@ sudo apt-get install -y ffmpeg xvfb
 Create your environment file:
 
 ```bash
-cp .env.example .env
+cp -n .env.example .env
 ```
 
 Then fill in the keys you plan to use.
@@ -163,7 +163,7 @@ Provider notes:
 - **OpenAI** is used for image generation/editing and Whisper transcription.
 - **fal.ai** runs Seedance 2.5 b-roll. **Replicate** is a legacy Seedance 2.0 fallback.
 - **ElevenLabs** can generate voiceover or music.
-- **AWS S3** is only needed if you use upload helpers in the demo composer.
+- **AWS S3** is optional. Demo composer uploads default to off. For an explicitly authorized transfer, set your own AWS_S3_BUCKET and pass upload_s3=True. Set ELEVENLABS_VOICE_ID for narration or supply a cleared voice_id. Keep real settings outside the downloaded release when possible.
 
 Never commit `.env`, cookies, generated videos, recordings, or user sessions.
 

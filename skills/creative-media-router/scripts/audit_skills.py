@@ -72,7 +72,7 @@ def inventory(roots):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--project", type=Path, default=Path("."))
-    parser.add_argument("--output", type=Path, default=Path(__file__).resolve().parents[1] / "references/installed-skills.json")
+    parser.add_argument("--output", type=Path, required=True, help="Private output path outside the installation")
     args = parser.parse_args()
     home = Path.home()
     rows, issues = inventory([

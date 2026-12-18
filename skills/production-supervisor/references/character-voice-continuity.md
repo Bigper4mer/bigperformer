@@ -6,6 +6,22 @@ Read the job record first. Identify the shot range, aspect ratio, visual treatme
 
 Create a project-local character-lock.json with an ordered reference_priority array. Each entry needs a role and a file relative to the lock. Compute SHA-256 for the source images. Open each one, verify that it depicts the intended person or design, and audit usage permission before sending anything to a provider. Reject conflicts between costume and identity before generation. Do not infer a license from access to a file.
 
+### Preflight contract
+
+The reference checker expects these exact role names. Each file is relative to the job directory, must resolve inside it and needs its own lowercase SHA-256 digest. Replace the illustrative paths and digest labels with real values before testing.
+
+```json
+{
+  "style_family": "project_cast",
+  "reference_priority": [
+    {"role": "identity_and_linework", "file": "assets/face.png", "sha256": "FACE_DIGEST"},
+    {"role": "wardrobe_prop_contact_scale_authority", "file": "assets/costume.png", "sha256": "COSTUME_DIGEST"}
+  ]
+}
+```
+
+Save this as character-lock.json in the job directory. Run `python3 scripts/media_preflight.py --kind thumbnail --package JOB` from this skill folder for a thumbnail. Use the video workflow for film delivery. A different approved style requires an explicit matching --expected-style-family argument.
+
 ## Shot checks
 
 1. Extract first visible, first contact, largest motion, direction reversal and last visible frames. Keep a crop of the face and a full-frame contact sheet. Label sides in screen coordinates.

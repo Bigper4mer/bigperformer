@@ -2,7 +2,7 @@
   "skills": {
     "3d-modeling-blender": {
       "files": 3,
-      "sha256": "de873a2c8949ba9b0cdf1d2194c66c48bab6baf0f19616759a1bbfd732a7d82a"
+      "sha256": "74bf4ad2e5d02814bfbcda5409f257734afcf89ba391e4d79f03a44986c28558"
     },
     "ai-media-generation": {
       "files": 2,
@@ -50,7 +50,7 @@
     },
     "creative-media-router": {
       "files": 15,
-      "sha256": "558e3c372c9df462896009151c366236ab50c43ae692a1450585d84490d0afb1"
+      "sha256": "dfc9f14791fcbc1cf3f2fb133304c9b498c3a51dfa9a531647463d347b1a8464"
     },
     "design-taste-frontend": {
       "files": 1,
@@ -70,7 +70,7 @@
     },
     "documentary-research": {
       "files": 5,
-      "sha256": "bad554a970b7b016660eb06691b5d4748cc76a906c7d2e0719c3d651a0aa6810"
+      "sha256": "85cd0cd044f42a8207ba872c37800c4d358e8f16c4590641dc2f1f8a877d5e6e"
     },
     "gsap-ad-studio": {
       "files": 13,
@@ -142,7 +142,7 @@
     },
     "lovart-api": {
       "files": 7,
-      "sha256": "9ca1befa265611950d0a7b15b6456f9575a026573f27b233673dbbbb04570af3"
+      "sha256": "1f328bbec36bd884f10335b173e8e57b160c27ec53eaf3fabd2443b7be1eb13a"
     },
     "motion-director": {
       "files": 1155,
@@ -178,7 +178,7 @@
     },
     "production-supervisor": {
       "files": 13,
-      "sha256": "561edafeb9c67e931de2cfd8ab1dd02049b0818a2762799df39d81887baff963"
+      "sha256": "1d36006d1307161ed59a2775f5e0dab465c341649fe9a4dc65ea3a6c0c5df5c4"
     },
     "rea-video": {
       "files": 14,
@@ -242,7 +242,7 @@
     },
     "replace-character": {
       "files": 5,
-      "sha256": "1298031af14360e59424c8f63a204ea74394bb6a7dbb0e63d5b1d3afe986f741"
+      "sha256": "13d8ff06ac6f78f692ead0a669d435e6d97fc6497f0c78b164f4d4d9c9f822a9"
     },
     "route-animation": {
       "files": 3,
@@ -250,7 +250,7 @@
     },
     "scenario-blender-expert": {
       "files": 6,
-      "sha256": "9c3a6b70b65fcfad1a3e2c3a2a3279e4ad115c58e14e3d5ec2168af1573cbef7"
+      "sha256": "2285ee1e95bd9cabd9077c419e043747bdc36e04a14ab8b0053a13c092080b38"
     },
     "scenario-blender-grease-pencil": {
       "files": 6,
@@ -273,8 +273,8 @@
       "sha256": "1ba3fdc15cd0cd6e3276005e080f27a1fa1c5b0695d594fb5b40db2bcef9cb34"
     },
     "super-video-maker": {
-      "files": 96,
-      "sha256": "691372f948f802c22cbe893317590a33d6142307f03b217d3bbb4a587059d3b7"
+      "files": 98,
+      "sha256": "69f5b33801472968f47d7b71059549e49e38ca67b2c8f29bcf3f52f7121ef9a0"
     },
     "template-prompt-to-motion-graphics-saas": {
       "files": 22,
@@ -294,7 +294,7 @@
     },
     "thumbnail-design": {
       "files": 4,
-      "sha256": "9002dc61ff18c6cf83254d351bf3de088fd1f64d69d2fa1c7c58364990a50a25"
+      "sha256": "5f66cbfff23006069ab1d35187131f4a35868549c9ed8f224bd1114767b5aca2"
     },
     "transcribe": {
       "files": 7,
@@ -345,8 +345,8 @@
       "sha256": "78be56f58a0f97f87b5ad58a66736855c2cad618e7116b0e0b63482d1885117c"
     },
     "vox-documentaries": {
-      "files": 2,
-      "sha256": "12fc30544fccac5818cf205aa0e216cd8ff4df8214566042802680d9fd4abb86"
+      "files": 13,
+      "sha256": "c546409e6cc1e252fd6b983099e5db49c44aff9e5d340ab715550398b52d7ef1"
     },
     "vox-style-editing": {
       "files": 2,
@@ -378,98 +378,289 @@
     }
   },
   "legacy": {
-    "3d-modeling-blender": "3625007d36db5781c0d1154922e7c47963f99cc7ff145e47d69d99a1bbad28da",
-    "ai-media-generation": "af850de012a80a675cb20acf49e5aab63fd1141b1e4b8fa3e21e44dacadefc16",
-    "ai-storyboard-director": "9605ba70de86269a7ed1cd806f56469321a021bdca8a243aa8cdc3ad8d44d69e",
-    "animated-content": "dee10049bbe104302002f21c8a5ab4c1bf7a5f772110912dc67a953d5e7afe52",
-    "audio-descriptions": "7872cf3d7b04d5e4c6258f8d9658228ca05303e75085f85d0c7952fa9aa36e9b",
-    "audio-engineering": "da38b5df6cbbffbd42959115e24726b85fe2150a575e89ca143312488fee6bc1",
-    "b-roll-finder": "063f30acad41ac1f8743d042b43ede9d8485745bc2e81c837302fa09352dd733",
-    "casefile-cinema": "5c3a0a2b3bc04937420f3bd95cfb7963af562338a4fbf7128da21303a2419de7",
-    "cinematic-commercial-workflow": "e685d745f66cb1fc5527b731012f65d569107c5b953673b215f79d0f9ede12de",
-    "computer-vision-opencv": "d736725fd7d28766bc5b818f97ff4f6d038760e941c9830b9c484c62eaa9b656",
-    "content-analyst": "7a0f307c0cdfc763753723c45be6e4a9b53adcca7c57ac7c677c796d396a2201",
-    "creative-director": "856a25ba67daacb1c4a03ba4b71693d47f4f5e33bc7f41177611cfb6befb159c",
-    "creative-media-router": "53e72378a783a325158a7e035022686a75284ee62480359af5afa2385aafdef5",
-    "design-taste-frontend": "4c2cf4954717dd34ec57ea75241642418eb6ff8ed4c6d231cd25c6c627e66cd0",
-    "director-agent": "e7446f995eaa1ed94a3dd830e8ecf38b906b0809e8f32050193abde6a452a645",
-    "documentary-film": "ae06cca7ef7313ca43d2584c207a56b40c5dbda9f588e9dc76e28749fd3c56c1",
-    "documentary-finishing": "7fc6c476c8da0bedb67f0bb67a198af80cc1639c071ff38b46493e1b5b41b0ee",
-    "documentary-research": "6b7b40c27951debb8a0fe38f84d02b638567b2eb988c7b9d308d4e025629f079",
-    "gsap-ad-studio": "c5b1f20f86c7c3d288d2555a0a1af9a8f6add1bd3f2f207b40604057ed6935f0",
-    "gsap-core": "8f0a2837ce3915305c2f3ab27b3b509576070ad52b2cfc4243987055996fe85f",
-    "gsap-frameworks": "c20b73ef4a73e3b140a69783277ba1ea9f7ece73d247e724e4f46ec7453eb4f8",
-    "gsap-performance": "6d92e1069210deb7b782267fbeb29cd37f8b7cd23b37e57f39888b2e1f1b3a74",
-    "gsap-plugins": "79cfc902b7b2610c0bd4eba3a7f8e0e57a2634572fc8a5b101ccc4520d557e40",
-    "gsap-react": "9c8178ca407f26ce0de72756ca638847f2dbf196c020b94a21794c65d7d34fba",
-    "gsap-scrolltrigger": "a3938a0d66184000f241b7469b3d98d1bad22a9cb7d56a8f75b6e5c30bee3629",
-    "gsap-timeline": "dcc3f8d20ab8736b4436c8e41973be9c0b1bd618118b1837ec8d3f35b76a8948",
-    "gsap-utils": "a18d1b73b4dc9d6d3c937571bc83bf4340a76e2ed97b6dcea8953f6174925657",
-    "gsap-video": "d4ebd2e47b32c51fa0390867b367b47160f215333de460ffb7e163d36a47d9ad",
-    "hook-builder": "a7cec85d3d1a081452071bea5253cae518282911ba02307370ee2cdb9538fa44",
-    "hyperframes-checklist": "a466535024fc7908a7a0ca8d8e9fd951d76030294026003670e11610e12b2086",
-    "image": "5994d707f75295023aa29813d26dd67bfdb9c06b0f70bf76788149123db2dd3b",
-    "image-prompt-writer": "337c1eefaab6cbb8c69436b1f37997de86809472a5c6d2406773a38194a7c3b9",
-    "imagegen": "c672370b7794b930ddf60007ba462b2d805fdf9876c4438157cbfd980db479b2",
-    "launch-motion": "810ed4ef15fffadb8d6fd030db44e9e189699e26e099b7325efc94373db9588d",
-    "lemo-opuscar": "0c888a60db8d46692ebe0e5a53fd406cca6436d9cbe7119cee245639d2524ab0",
-    "lovart-api": "1fb8da562e52dd28b7d9c5bb020797f78b5128a4e26d2bf1045f799842840b3b",
-    "motion-director": "2bd1c0df79bec01e10a16a3e4280f8a24b0a7e8f134e1c392120ccb0300e1cb9",
-    "motion-graphics": "90f93abb823a35fe874e68a4bff740ad4048c374625ce78ae89e90742c9bee9c",
-    "motion-graphics-pro": "58b30ac82343da1830ff0382513963305ef3c925ebf3222fc886013bdb9e9aaf",
-    "newspaper-montage": "a54c02cdf7581cac3a8a2db61c4af35bd1acd3056b9a62099df360aab4e5ff25",
-    "opus-motion": "96b1beff0db382d4a06946de283b364533d149b2999a6a051687f045fb709c99",
-    "papier-mache-story-studio": "bbdf0d9b28525834e881649a27b631dbe62c07ec4bad4592c0581a411af2f0e4",
-    "pixelfx": "a356b4dde113e274f9b91e6e8bb6b0d8af88c4644cf73a581ea711035522b627",
-    "produce-ai-video": "f94ca7823531c69562b3051778a5dbf66f5cbd11d57d07a759bc0f8daa7a3907",
-    "production-supervisor": "ac82e133b6c66ef53a8f1b896244d90bef025d0c547553d01676dc7c275903e2",
-    "rea-video": "98f7c351b5d9468ef58c060b20788d125c8e5c6c25aace538268bbe60c05c095",
-    "reference-board-recreator": "0146e371a185676fd93fb1ac5a9e76f9c946c004182026b3a4d55701475be581",
-    "remotion-best-practices": "6ed8daaffb488e517cf751ecb2741a6e4dd18d63c279e49125ef58b94dc4372a",
-    "remotion-captions": "2dd591c917b4cfdc9d9f55ad61068c00376761b046ba6efbe045f28412d77253",
-    "remotion-create": "1e6a505920963e749927779ae235080229c864f10bc5e3d4bbcec46c676a6cb3",
-    "remotion-docs": "1cf41a40fc6b48b99198991df24a28ce90f79b1b51311b25bae40d5d267c9a38",
-    "remotion-interactivity": "4a43b8027dd4ed99cc2a7e55879077493aed66179b01d56cddbf608bb551fca7",
-    "remotion-license": "b5b2e30abdb961d6c2c509b84b18aae6ec88c50df54ea48802dfa73a077a13a7",
-    "remotion-maps": "85b4be0db044cee1b26da83b3c5116ce1f3caa20afc149f82739123460408f36",
-    "remotion-markup": "851010a59f80060a11932303f1c036c278bac5cdaf9cb4cf5d3de4d8ca9c06c8",
-    "remotion-multimedia": "f11ea10406adfa7b7a44c26a3082ae9fb80245743e3ee51ddf561c3dfdf4eb6f",
-    "remotion-render": "0b6b8a6bebb99d2c0c267c99948afb34eee96ae85b6c945c03e2da93a6aa8a57",
-    "remotion-saas": "35fa615210bef8b83e9e72f2fe6ab70de46076d6dc2412cf3e8edba4df1b44dd",
-    "remotion-studio": "6e155b8b156953535532f084c6062c9c7cc0826f39c9dfd4a1b023d8029abb2b",
-    "remotion-upgrade": "104c82d0ba75a1ba709225bcffdc03b11ad6859b306d9bab9f767ac4ce4dab63",
-    "replace-character": "ce33c47773becb0807726ee5351c025d16f52f6a13f99d0de4656d2110ebbd91",
-    "scenario-blender-expert": "1fc0a8103af58612f4c1b9aba29d5092e814c58758a024fe556bcba25ce9b25c",
-    "scenario-blender-grease-pencil": "665541ebd6ca4aff9b693a9e335b2dd57932883c3dc6ea5bee1bf8bf5ce6b781",
-    "sfx-designer": "dd2f9e4aca2094ed0dbe98f344069577dff45b7465d952bb6ccf521413346f9c",
-    "short-form-editorial-video": "f1d349a54d96b401e27509d795330907544dd397608bf1ea8afa6da922ba77a7",
-    "shot-director": "c0d319dfb22f3f901b5398c4478420a37e2999e04c28f76b8d58f04514859b38",
-    "sora": "119b74bd0a0fb3b89b61d4f7173cd086b61d42223fae36b03ca066c04fec26ea",
-    "super-video-maker": "643950cc6679b1136425098c5d462eeaa941985c24cd31a42a28af36ab520c34",
-    "template-prompt-to-motion-graphics-saas": "9a42234ba975fc9e8f1071bb0e43963314bbdf8890cff29299cf3cc6a09ee084",
-    "threejs-animation": "663af51abd26e0663918140bbdff5e992afba8ec5cf1ff15db56d0cf050b81fa",
-    "threejs-creative-engineering": "f60a33b5b49523f9af6818a62af4564de2bf649b29cf088163de40716ca61766",
-    "thumbnail-color-grading": "5ec2b3b6740067954dc727d96e82235385922f045ef3f41b96100dc61d88654b",
-    "thumbnail-design": "6738cbf73fa63b19d07312d03942de65e050d53214a7e68f11b61e376a97eeaf",
-    "transcribe": "275717ea1325adab15c375611ffa947924b9e3a6b50ac0e701e621de13035174",
-    "vfx-compositing": "a3424ec9d8e2579f8aa2901b274292d0659ad3f1ea655d1975c4fe21d733fb20",
-    "video": "92dcbabb42b80ee75e0ae175941466d97719b12a82f2f0fc9afbdd674ca24b59",
-    "video-accessibility": "b1330a49f789bf0a3ea3b39eeedba10602b36b12bf6b7c0b832ba6ed790bde79",
-    "video-captions": "d5933f6c9a8955498f7be1caf92f18104617fde9b06d28ffdb5126f3184208ab",
-    "video-editing-nle": "cc5dc2545bbb5175fd306329ebcae8202b6d3cd81f1516c5dc072241a016a9ed",
-    "video-optimization": "a9eef9641626c946f9d5b333205e117b705c4fe7cfda7c42a4e10d6c6d1880a1",
-    "video-production": "9b9dbc675f7e01e063aa3179dda0ad0d73124419e001e8bc91a9f0054ff5e326",
-    "video-shotcraft": "24a1e25eeec48b999dd3652a10649d09bf64b7f9f56d49fad745c6ab80b91062",
-    "video-thumbnail": "c22a0ad51f6314b2232dd6091be2491aa3f9a9e6110d8d2620c98c8546481a0e",
-    "vox-director": "47fd7c77378f3b5a0b80e116afb04ae00188c9ae159886e16ff55eed39182101",
-    "vox-doc-script": "0066a6a733588cd40f8ad416176125ab013df644c9c1cffd53606d713fb9b2d1",
-    "vox-documentaries": "1ef515e79f0a506f1bedd59874eb86856538d6d23f9a75e068c29ae625f9d09c",
-    "vox-style-editing": "552a6242d47aea617ef36f3e24e9bba976917af267e611c6c0714410ef7277c7",
-    "watch": "4c3ff88ff5d96adc05feb1ea4eb6a88f422a84ed236f2f7b26be2bf0c3409125",
-    "whiteboard-map-drawing": "f7cb27330c31114bcb0cc46e1f9dfe1ce6415846b8b07188251c92a845d693c0",
-    "writing-beats": "e9b3a21e85fb753bf19431ddc271beaf151aac1b5c5942c0e33f74fd53c20b3a",
-    "youtube-downloader": "0c940a80ac4741dd184d7a7a0f68c098032e0436dfff090c5eb7d12d8121e5d4",
-    "youtube-seo": "11f6ba87181528a05b8fb42a7dfa590e331f001de0d49faa530012c8e13d36a5",
-    "yt-package": "a851a1057c35a3aa9c91c654d7955ae34fe54d4414d7c56d9e0c2d781dfe34a0"
+    "3d-modeling-blender": [
+      "3625007d36db5781c0d1154922e7c47963f99cc7ff145e47d69d99a1bbad28da",
+      "de873a2c8949ba9b0cdf1d2194c66c48bab6baf0f19616759a1bbfd732a7d82a"
+    ],
+    "ai-media-generation": [
+      "af850de012a80a675cb20acf49e5aab63fd1141b1e4b8fa3e21e44dacadefc16"
+    ],
+    "ai-storyboard-director": [
+      "9605ba70de86269a7ed1cd806f56469321a021bdca8a243aa8cdc3ad8d44d69e"
+    ],
+    "animated-content": [
+      "dee10049bbe104302002f21c8a5ab4c1bf7a5f772110912dc67a953d5e7afe52"
+    ],
+    "audio-descriptions": [
+      "7872cf3d7b04d5e4c6258f8d9658228ca05303e75085f85d0c7952fa9aa36e9b"
+    ],
+    "audio-engineering": [
+      "da38b5df6cbbffbd42959115e24726b85fe2150a575e89ca143312488fee6bc1"
+    ],
+    "b-roll-finder": [
+      "063f30acad41ac1f8743d042b43ede9d8485745bc2e81c837302fa09352dd733"
+    ],
+    "casefile-cinema": [
+      "5c3a0a2b3bc04937420f3bd95cfb7963af562338a4fbf7128da21303a2419de7"
+    ],
+    "cinematic-commercial-workflow": [
+      "e685d745f66cb1fc5527b731012f65d569107c5b953673b215f79d0f9ede12de"
+    ],
+    "computer-vision-opencv": [
+      "d736725fd7d28766bc5b818f97ff4f6d038760e941c9830b9c484c62eaa9b656"
+    ],
+    "content-analyst": [],
+    "creative-director": [
+      "856a25ba67daacb1c4a03ba4b71693d47f4f5e33bc7f41177611cfb6befb159c"
+    ],
+    "creative-media-router": [
+      "53e72378a783a325158a7e035022686a75284ee62480359af5afa2385aafdef5",
+      "558e3c372c9df462896009151c366236ab50c43ae692a1450585d84490d0afb1"
+    ],
+    "design-taste-frontend": [
+      "4c2cf4954717dd34ec57ea75241642418eb6ff8ed4c6d231cd25c6c627e66cd0"
+    ],
+    "director-agent": [
+      "e7446f995eaa1ed94a3dd830e8ecf38b906b0809e8f32050193abde6a452a645"
+    ],
+    "documentary-film": [
+      "ae06cca7ef7313ca43d2584c207a56b40c5dbda9f588e9dc76e28749fd3c56c1"
+    ],
+    "documentary-finishing": [
+      "7fc6c476c8da0bedb67f0bb67a198af80cc1639c071ff38b46493e1b5b41b0ee"
+    ],
+    "documentary-research": [
+      "6b7b40c27951debb8a0fe38f84d02b638567b2eb988c7b9d308d4e025629f079",
+      "bad554a970b7b016660eb06691b5d4748cc76a906c7d2e0719c3d651a0aa6810"
+    ],
+    "gsap-ad-studio": [
+      "c5b1f20f86c7c3d288d2555a0a1af9a8f6add1bd3f2f207b40604057ed6935f0"
+    ],
+    "gsap-core": [
+      "8f0a2837ce3915305c2f3ab27b3b509576070ad52b2cfc4243987055996fe85f"
+    ],
+    "gsap-frameworks": [
+      "c20b73ef4a73e3b140a69783277ba1ea9f7ece73d247e724e4f46ec7453eb4f8"
+    ],
+    "gsap-performance": [
+      "6d92e1069210deb7b782267fbeb29cd37f8b7cd23b37e57f39888b2e1f1b3a74"
+    ],
+    "gsap-plugins": [
+      "79cfc902b7b2610c0bd4eba3a7f8e0e57a2634572fc8a5b101ccc4520d557e40"
+    ],
+    "gsap-react": [
+      "9c8178ca407f26ce0de72756ca638847f2dbf196c020b94a21794c65d7d34fba"
+    ],
+    "gsap-scrolltrigger": [
+      "a3938a0d66184000f241b7469b3d98d1bad22a9cb7d56a8f75b6e5c30bee3629"
+    ],
+    "gsap-timeline": [
+      "dcc3f8d20ab8736b4436c8e41973be9c0b1bd618118b1837ec8d3f35b76a8948"
+    ],
+    "gsap-utils": [
+      "a18d1b73b4dc9d6d3c937571bc83bf4340a76e2ed97b6dcea8953f6174925657"
+    ],
+    "gsap-video": [
+      "d4ebd2e47b32c51fa0390867b367b47160f215333de460ffb7e163d36a47d9ad"
+    ],
+    "hook-builder": [
+      "a7cec85d3d1a081452071bea5253cae518282911ba02307370ee2cdb9538fa44"
+    ],
+    "hyperframes-checklist": [
+      "a466535024fc7908a7a0ca8d8e9fd951d76030294026003670e11610e12b2086"
+    ],
+    "image": [
+      "5994d707f75295023aa29813d26dd67bfdb9c06b0f70bf76788149123db2dd3b"
+    ],
+    "image-prompt-writer": [
+      "337c1eefaab6cbb8c69436b1f37997de86809472a5c6d2406773a38194a7c3b9"
+    ],
+    "imagegen": [
+      "c672370b7794b930ddf60007ba462b2d805fdf9876c4438157cbfd980db479b2"
+    ],
+    "launch-motion": [
+      "810ed4ef15fffadb8d6fd030db44e9e189699e26e099b7325efc94373db9588d"
+    ],
+    "lemo-opuscar": [
+      "0c888a60db8d46692ebe0e5a53fd406cca6436d9cbe7119cee245639d2524ab0"
+    ],
+    "lovart-api": [
+      "1fb8da562e52dd28b7d9c5bb020797f78b5128a4e26d2bf1045f799842840b3b",
+      "9ca1befa265611950d0a7b15b6456f9575a026573f27b233673dbbbb04570af3"
+    ],
+    "motion-director": [
+      "2bd1c0df79bec01e10a16a3e4280f8a24b0a7e8f134e1c392120ccb0300e1cb9"
+    ],
+    "motion-graphics": [
+      "90f93abb823a35fe874e68a4bff740ad4048c374625ce78ae89e90742c9bee9c"
+    ],
+    "motion-graphics-pro": [
+      "58b30ac82343da1830ff0382513963305ef3c925ebf3222fc886013bdb9e9aaf"
+    ],
+    "newspaper-montage": [
+      "a54c02cdf7581cac3a8a2db61c4af35bd1acd3056b9a62099df360aab4e5ff25"
+    ],
+    "opus-motion": [
+      "96b1beff0db382d4a06946de283b364533d149b2999a6a051687f045fb709c99"
+    ],
+    "papier-mache-story-studio": [
+      "bbdf0d9b28525834e881649a27b631dbe62c07ec4bad4592c0581a411af2f0e4"
+    ],
+    "pixelfx": [
+      "a356b4dde113e274f9b91e6e8bb6b0d8af88c4644cf73a581ea711035522b627"
+    ],
+    "produce-ai-video": [
+      "f94ca7823531c69562b3051778a5dbf66f5cbd11d57d07a759bc0f8daa7a3907"
+    ],
+    "production-supervisor": [
+      "561edafeb9c67e931de2cfd8ab1dd02049b0818a2762799df39d81887baff963",
+      "ac82e133b6c66ef53a8f1b896244d90bef025d0c547553d01676dc7c275903e2"
+    ],
+    "rea-video": [
+      "98f7c351b5d9468ef58c060b20788d125c8e5c6c25aace538268bbe60c05c095"
+    ],
+    "reference-board-recreator": [
+      "0146e371a185676fd93fb1ac5a9e76f9c946c004182026b3a4d55701475be581"
+    ],
+    "remotion-best-practices": [
+      "6ed8daaffb488e517cf751ecb2741a6e4dd18d63c279e49125ef58b94dc4372a"
+    ],
+    "remotion-captions": [
+      "2dd591c917b4cfdc9d9f55ad61068c00376761b046ba6efbe045f28412d77253"
+    ],
+    "remotion-create": [
+      "1e6a505920963e749927779ae235080229c864f10bc5e3d4bbcec46c676a6cb3"
+    ],
+    "remotion-docs": [
+      "1cf41a40fc6b48b99198991df24a28ce90f79b1b51311b25bae40d5d267c9a38"
+    ],
+    "remotion-interactivity": [
+      "4a43b8027dd4ed99cc2a7e55879077493aed66179b01d56cddbf608bb551fca7"
+    ],
+    "remotion-license": [
+      "b5b2e30abdb961d6c2c509b84b18aae6ec88c50df54ea48802dfa73a077a13a7"
+    ],
+    "remotion-maps": [
+      "85b4be0db044cee1b26da83b3c5116ce1f3caa20afc149f82739123460408f36"
+    ],
+    "remotion-markup": [
+      "851010a59f80060a11932303f1c036c278bac5cdaf9cb4cf5d3de4d8ca9c06c8"
+    ],
+    "remotion-multimedia": [
+      "f11ea10406adfa7b7a44c26a3082ae9fb80245743e3ee51ddf561c3dfdf4eb6f"
+    ],
+    "remotion-render": [
+      "0b6b8a6bebb99d2c0c267c99948afb34eee96ae85b6c945c03e2da93a6aa8a57"
+    ],
+    "remotion-saas": [
+      "35fa615210bef8b83e9e72f2fe6ab70de46076d6dc2412cf3e8edba4df1b44dd"
+    ],
+    "remotion-studio": [
+      "6e155b8b156953535532f084c6062c9c7cc0826f39c9dfd4a1b023d8029abb2b"
+    ],
+    "remotion-upgrade": [
+      "104c82d0ba75a1ba709225bcffdc03b11ad6859b306d9bab9f767ac4ce4dab63"
+    ],
+    "replace-character": [
+      "1298031af14360e59424c8f63a204ea74394bb6a7dbb0e63d5b1d3afe986f741",
+      "ce33c47773becb0807726ee5351c025d16f52f6a13f99d0de4656d2110ebbd91"
+    ],
+    "route-animation": [],
+    "scenario-blender-expert": [
+      "1fc0a8103af58612f4c1b9aba29d5092e814c58758a024fe556bcba25ce9b25c",
+      "9c3a6b70b65fcfad1a3e2c3a2a3279e4ad115c58e14e3d5ec2168af1573cbef7"
+    ],
+    "scenario-blender-grease-pencil": [
+      "665541ebd6ca4aff9b693a9e335b2dd57932883c3dc6ea5bee1bf8bf5ce6b781"
+    ],
+    "sfx-designer": [
+      "dd2f9e4aca2094ed0dbe98f344069577dff45b7465d952bb6ccf521413346f9c"
+    ],
+    "short-form-editorial-video": [],
+    "shot-director": [
+      "c0d319dfb22f3f901b5398c4478420a37e2999e04c28f76b8d58f04514859b38"
+    ],
+    "sora": [
+      "119b74bd0a0fb3b89b61d4f7173cd086b61d42223fae36b03ca066c04fec26ea"
+    ],
+    "super-video-maker": [
+      "643950cc6679b1136425098c5d462eeaa941985c24cd31a42a28af36ab520c34",
+      "691372f948f802c22cbe893317590a33d6142307f03b217d3bbb4a587059d3b7"
+    ],
+    "template-prompt-to-motion-graphics-saas": [
+      "9a42234ba975fc9e8f1071bb0e43963314bbdf8890cff29299cf3cc6a09ee084"
+    ],
+    "threejs-animation": [
+      "663af51abd26e0663918140bbdff5e992afba8ec5cf1ff15db56d0cf050b81fa"
+    ],
+    "threejs-creative-engineering": [
+      "f60a33b5b49523f9af6818a62af4564de2bf649b29cf088163de40716ca61766"
+    ],
+    "thumbnail-color-grading": [],
+    "thumbnail-design": [
+      "6738cbf73fa63b19d07312d03942de65e050d53214a7e68f11b61e376a97eeaf",
+      "9002dc61ff18c6cf83254d351bf3de088fd1f64d69d2fa1c7c58364990a50a25"
+    ],
+    "transcribe": [
+      "275717ea1325adab15c375611ffa947924b9e3a6b50ac0e701e621de13035174"
+    ],
+    "vfx-compositing": [
+      "a3424ec9d8e2579f8aa2901b274292d0659ad3f1ea655d1975c4fe21d733fb20"
+    ],
+    "video": [
+      "92dcbabb42b80ee75e0ae175941466d97719b12a82f2f0fc9afbdd674ca24b59"
+    ],
+    "video-accessibility": [
+      "b1330a49f789bf0a3ea3b39eeedba10602b36b12bf6b7c0b832ba6ed790bde79"
+    ],
+    "video-captions": [
+      "d5933f6c9a8955498f7be1caf92f18104617fde9b06d28ffdb5126f3184208ab"
+    ],
+    "video-editing-nle": [
+      "cc5dc2545bbb5175fd306329ebcae8202b6d3cd81f1516c5dc072241a016a9ed"
+    ],
+    "video-optimization": [
+      "a9eef9641626c946f9d5b333205e117b705c4fe7cfda7c42a4e10d6c6d1880a1"
+    ],
+    "video-production": [
+      "9b9dbc675f7e01e063aa3179dda0ad0d73124419e001e8bc91a9f0054ff5e326"
+    ],
+    "video-shotcraft": [
+      "24a1e25eeec48b999dd3652a10649d09bf64b7f9f56d49fad745c6ab80b91062"
+    ],
+    "video-thumbnail": [
+      "c22a0ad51f6314b2232dd6091be2491aa3f9a9e6110d8d2620c98c8546481a0e"
+    ],
+    "vox-director": [
+      "47fd7c77378f3b5a0b80e116afb04ae00188c9ae159886e16ff55eed39182101"
+    ],
+    "vox-doc-script": [
+      "0066a6a733588cd40f8ad416176125ab013df644c9c1cffd53606d713fb9b2d1"
+    ],
+    "vox-documentaries": [
+      "12fc30544fccac5818cf205aa0e216cd8ff4df8214566042802680d9fd4abb86",
+      "1ef515e79f0a506f1bedd59874eb86856538d6d23f9a75e068c29ae625f9d09c"
+    ],
+    "vox-style-editing": [
+      "552a6242d47aea617ef36f3e24e9bba976917af267e611c6c0714410ef7277c7"
+    ],
+    "watch": [
+      "4c3ff88ff5d96adc05feb1ea4eb6a88f422a84ed236f2f7b26be2bf0c3409125"
+    ],
+    "whiteboard-map-drawing": [
+      "f7cb27330c31114bcb0cc46e1f9dfe1ce6415846b8b07188251c92a845d693c0"
+    ],
+    "writing-beats": [
+      "e9b3a21e85fb753bf19431ddc271beaf151aac1b5c5942c0e33f74fd53c20b3a"
+    ],
+    "youtube-downloader": [
+      "0c940a80ac4741dd184d7a7a0f68c098032e0436dfff090c5eb7d12d8121e5d4"
+    ],
+    "youtube-seo": [
+      "11f6ba87181528a05b8fb42a7dfa590e331f001de0d49faa530012c8e13d36a5"
+    ],
+    "yt-package": [
+      "a851a1057c35a3aa9c91c654d7955ae34fe54d4414d7c56d9e0c2d781dfe34a0"
+    ]
   }
 }

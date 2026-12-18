@@ -7,10 +7,10 @@ Each link opens the actual instructions. Use the containing folder for scripts, 
 - [video](skills/video/SKILL.md) — Write or fix a video generation prompt · [folder](skills/video/) · 14 files
 - [hook-builder](skills/hook-builder/SKILL.md) — Design a truthful opening for a short feed · [folder](skills/hook-builder/) · 2 files
 - [motion-director](skills/motion-director/SKILL.md) — Direct a motion graphics sequence · [folder](skills/motion-director/) · 1155 files
-- [super-video-maker](skills/super-video-maker/SKILL.md) — Coordinate a mixed live, generated and animated cut · [folder](skills/super-video-maker/) · 96 files
+- [super-video-maker](skills/super-video-maker/SKILL.md) — Coordinate a mixed live, generated and animated cut · [folder](skills/super-video-maker/) · 98 files
 - [image](skills/image/SKILL.md) — Develop reference-led stills for video · [folder](skills/image/) · 24 files
 - [design-taste-frontend](skills/design-taste-frontend/SKILL.md) — Design an interface for on-camera demonstrations · [folder](skills/design-taste-frontend/) · 1 file
-- [vox-documentaries](skills/vox-documentaries/SKILL.md) — Plan a paper-collage explainer · [folder](skills/vox-documentaries/) · 2 files
+- [vox-documentaries](skills/vox-documentaries/SKILL.md) — Plan a paper-collage explainer · [folder](skills/vox-documentaries/) · 13 files
 - [papier-mache-story-studio](skills/papier-mache-story-studio/SKILL.md) — Animate a tactile paper character · [folder](skills/papier-mache-story-studio/) · 16 files
 - [hyperframes-checklist](skills/hyperframes-checklist/SKILL.md) — Repair Shorts interface overlap and verify a rendered cut · [folder](skills/hyperframes-checklist/) · 3 files
 

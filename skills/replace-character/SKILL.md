@@ -21,9 +21,9 @@ Natural language such as “replace Michael in this video with our presenter” 
 ## Defaults
 
 - New package: descriptive kebab-case folder under `.`. Resume a matching existing job instead of duplicating it.
-- Replacement: use only the supplied character identity, wardrobe and scene references. Require an explicit lock for generation.
+- Replacement: use only the supplied character identity, wardrobe and scene references. Require an explicit lock for generation. See the [reference schema](../production-supervisor/references/character-voice-continuity.md#preflight-contract) for compatible roles and checksums.
 - Preserve every original cut, camera move, bystander, dialogue word, original audio offset/tail, subtitle style/timing, aspect ratio, resolution and native presentation timestamp. Match visible lens/lighting traits; do not invent focal lengths. A CFR review preview is not the timing authority.
-- No new voice, music, branding, outro, thumbnail or upload unless requested. For established remix packaging, use verified artwork in the case study and the thumbnail skill.
+- No new voice, music, branding, outro, thumbnail or upload unless requested. For established remix packaging, supply approved artwork and use the [thumbnail skill](../thumbnail-design/SKILL.md).
 - One selected take per segment; no speculative variants. Keep same-shot handles outside the final edit. No automatic paid retry unless a bounded retry budget is explicitly authorized.
 - Finish the authorized batch without asking “next?” after each good clip. Technical/visual review can be agent-led; final human playback acceptance stays labeled pending.
 

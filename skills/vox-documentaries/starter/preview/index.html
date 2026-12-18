@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Editorial explainer style study</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #141414; color: #eee8da; font: 15px Arial, sans-serif; }
+    canvas { display: block; width: 100%; height: auto; aspect-ratio: 16/9; }
+    .controls { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; padding: 14px 18px; }
+    button, input { accent-color: #ffe100; }
+    button { background: #ffe100; color: #141414; border: 0; border-radius: 3px; padding: 9px 16px; font: inherit; cursor: pointer; }
+    input[type=range] { flex: 1; min-width: 100px; }
+    output { font-variant-numeric: tabular-nums; }
+    p { margin: 0; padding: 0 18px 16px; font-size: 12px; color: #bcb7ab; line-height: 1.5; }
+    a { color: inherit; }
+    :focus-visible { outline: 3px solid white; outline-offset: 3px; }
+    .render-only .controls, .render-only p { display: none; }
+  </style>
+</head>
+<body>
+  <canvas id="study" width="1920" height="1080" role="img" aria-label="A four-scene paper documentary style study: title, synthetic comparison chart, demonstration document and process diagram."></canvas>
+  <div class="controls">
+    <button id="play" type="button">Play study</button>
+    <label for="time">Position</label><input id="time" type="range" min="0" max="19.999" step="0.033333" value="0">
+    <output id="clock" for="time">0.0 / 20s</output>
+    <label for="accent">Accent</label><input id="accent" type="color" value="#ffe100">
+    <label><input id="stepped" type="checkbox"> Stepped motion</label>
+  </div>
+  <p>20-second silent style study. Synthetic chart, demonstration document and schematic process; no factual news or geographic claims. Fonts use system fallbacks. Changes here last for this view; edit style.json to save project settings.</p>
+  <script src="style.js"></script>
+  <script src="preview.js"></script>
+</body>
+</html>

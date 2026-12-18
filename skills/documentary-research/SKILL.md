@@ -13,7 +13,7 @@ Read the nearest repository instructions and relevant package context, brief, lo
 
 Resolve topic/core question, audience and practical payoff, duration, aspect ratio, language, tone and requested stage from the request or existing brief. Ask only for missing decisions that affect the work. Do not restart a completed intake or force numbered menus. Offer topics only when requested or no subject is supplied; call an idea trending only with current evidence.
 
-For new Studio script/channel planning in the Hyperframes workspace, read `docs/research/2026-09-09-studio-youtube-performance-guidance.md` once. Treat its analytics as historical. Prefer a concrete buyer decision and useful opening; preserve another audience or historical topic when the user selects it.
+For script and channel planning, use the project’s dated performance evidence and [measurement guide](../content-analyst/references/measurement.md). If metrics are missing, label predictions and choose a measurable audience question. Open with a concrete decision that the film resolves.
 
 ## Research and write
 

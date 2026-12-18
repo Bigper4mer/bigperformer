@@ -50,11 +50,13 @@ For selected add-ons, check once in the actual working process before use. In a 
 ```python
 from pathlib import Path
 import runpy
-check = runpy.run_path(str(Path.home() / ".codex/skills/3d-modeling-blender/scripts/check_addons.py"))["check"]
+import os
+# Set SKILL_DIR to the directory containing this SKILL.md.
+check = runpy.run_path(str(Path(os.environ["SKILL_DIR"]) / "scripts/check_addons.py"))["check"]
 check("add_camera_rigs", "light_it_up")
 ```
 
-For a complete inventory run `/Applications/Blender.app/Contents/MacOS/Blender -b --offline-mode --python-exit-code 1 -P "$HOME/.codex/skills/3d-modeling-blender/scripts/check_addons.py"`. Registration alone does not demonstrate use. Check the operator context and resulting geometry, motion or render. If a tool requires a viewport, use a connected Blender session when available or an appropriate native fallback. Never save global changes just to complete a scene.
+Set SKILL_DIR to this skill’s absolute folder in your installation. For example, use `export SKILL_DIR="$HOME/.agents/skills/3d-modeling-blender"` for the global install. Run `blender -b --offline-mode --python-exit-code 1 -P "$SKILL_DIR/scripts/check_addons.py" -- add_camera_rigs` with the required add-on keys. The script stops at the first unavailable add-on. Registration alone does not demonstrate use. Check the operator context and resulting geometry, motion or render. If a tool requires a viewport, use a connected Blender session when available or an appropriate native fallback. Never save global changes just to complete a scene.
 
 **Blendkit / BlenderKit is free-only across projects.** Run the blenderkit check before sourcing. It requires BLENDERKIT_FREE_ONLY_MANIFEST pointing to a trusted, independently reviewed free-only checksum file for client_lib.py, download.py, search.py and ui_panels.py. Without it, skip BlenderKit and build original geometry. Require explicit free metadata for the selected asset and variant, no paid price, download eligibility and suitable license terms. Record the source ID, author and license with the project. Free-first sorting or account access alone is insufficient. If the check fails, metadata is ambiguous or the extension changed, skip Blendkit and use approved local assets or native geometry. Revalidate the local filter after updates. Never bypass the guard, buy assets, start trials or upload project material.
 

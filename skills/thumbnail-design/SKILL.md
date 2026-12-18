@@ -18,8 +18,8 @@ Default to one strong candidate, not a strategy exercise. Reuse the package, app
 
 - Approved style examples needed: [benchmarks.md](references/benchmarks.md). They are design references, not universal character authorities.
 - New tool path or dependency failure: [dependencies.md](references/dependencies.md). Run the production preflight once before generation/export; reuse a valid check only while the relevant inputs and environment remain unchanged.
-- Missing character authority: production skill's `references/character-voice-continuity.md`. A user-approved film-specific lock supersedes generic defaults.
-- Upload ambiguity, new video or release issue: production skill's `references/thumbnail-release.md`. No need to load its entrypoint first.
+- Missing character authority: production skill's [character-voice-continuity](../production-supervisor/references/character-voice-continuity.md). A user-approved film-specific lock supersedes generic defaults.
+- Upload ambiguity, new video or release issue: production skill's [thumbnail-release](../production-supervisor/references/thumbnail-release.md). No need to load its entrypoint first.
 
 Keep prompt/provider, reference lineage, approval/cost cap, final file/hash and QA in the existing record. Same-job approval persists within scope; generation approval alone does not authorize uploading. Inspect uncertain paid-call status before retrying. Display corrected identity after a rejection; never promise a 100% generated match.
 
